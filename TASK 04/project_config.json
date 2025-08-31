@@ -1,0 +1,54 @@
+{
+  "data_source": {
+    "twitter_dataset": "https://www.kaggle.com/datasets/jp797498e/twitter-entity-sentiment-analysis",
+    "columns": [
+      "Tweet_ID",
+      "entity",
+      "sentiment",
+      "Tweet_content"
+    ]
+  },
+  "preprocessing": {
+    "steps": [
+      "Remove URLs and mentions",
+      "Remove hashtags",
+      "Remove special characters",
+      "Convert to lowercase",
+      "Remove stopwords",
+      "Lemmatization",
+      "Handle negations"
+    ]
+  },
+  "models": {
+    "traditional_ml": [
+      "Naive Bayes",
+      "SVM",
+      "Logistic Regression"
+    ],
+    "deep_learning": [
+      "LSTM",
+      "BiLSTM",
+      "BERT",
+      "RoBERTa"
+    ],
+    "evaluation_metrics": [
+      "Accuracy",
+      "Precision",
+      "Recall",
+      "F1-Score"
+    ]
+  },
+  "visualization": {
+    "charts": [
+      "Word Clouds",
+      "Sentiment Distribution",
+      "Time Series",
+      "Entity Analysis"
+    ],
+    "dashboard_features": [
+      "Real-time monitoring",
+      "Interactive filters",
+      "Export options"
+    ]
+  }
+}

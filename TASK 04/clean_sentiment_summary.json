@@ -1,0 +1,67 @@
+{
+  "total_tweets": 1000,
+  "sentiment_distribution": {
+    "Positive": 348,
+    "Negative": 332,
+    "Neutral": 320
+  },
+  "top_entities": {
+    "Netflix": 113,
+    "SpaceX": 108,
+    "Microsoft": 108,
+    "OpenAI": 105,
+    "Facebook": 102
+  },
+  "entity_sentiment_percentages": {
+    "Amazon": {
+      "positive": 32.631578947368425,
+      "negative": 27.368421052631582,
+      "neutral": 40.0
+    },
+    "Apple": {
+      "positive": 48.19277108433735,
+      "negative": 30.120481927710845,
+      "neutral": 21.686746987951807
+    },
+    "Facebook": {
+      "positive": 25.49019607843137,
+      "negative": 38.23529411764706,
+      "neutral": 36.27450980392157
+    },
+    "Google": {
+      "positive": 29.411764705882355,
+      "negative": 36.470588235294116,
+      "neutral": 34.11764705882353
+    },
+    "Microsoft": {
+      "positive": 37.03703703703704,
+      "negative": 28.703703703703702,
+      "neutral": 34.25925925925926
+    },
+    "Netflix": {
+      "positive": 36.283185840707965,
+      "negative": 28.31858407079646,
+      "neutral": 35.39823008849557
+    },
+    "OpenAI": {
+      "positive": 27.61904761904762,
+      "negative": 40.0,
+      "neutral": 32.38095238095238
+    },
+    "SpaceX": {
+      "positive": 35.18518518518518,
+      "negative": 32.407407407407405,
+      "neutral": 32.407407407407405
+    },
+    "Tesla": {
+      "positive": 30.0,
+      "negative": 41.0,
+      "neutral": 28.999999999999996
+    },
+    "Twitter": {
+      "positive": 47.524752475247524,
+      "negative": 29.7029702970297,
+      "neutral": 22.772277227722775
+    }
+  }
+}

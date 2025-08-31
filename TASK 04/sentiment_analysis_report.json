@@ -1,0 +1,21 @@
+{
+  "dataset_overview": {
+    "total_tweets": 1000,
+    "unique_entities": 10,
+    "date_range": "2025-06-05 to 2025-07-05",
+    "sentiment_distribution": {
+      "Positive": 348,
+      "Negative": 332,
+      "Neutral": 320
+    }
+  },
+  "entity_analysis": {
+    "Netflix": 113,
+    "SpaceX": 108,
+    "Microsoft": 108,
+    "OpenAI": 105,
+    "Facebook": 102
+  },
+  "daily_trends": {
+    "Negative": {
+      

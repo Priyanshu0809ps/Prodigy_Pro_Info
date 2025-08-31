@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Sentiment Analysis Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <h1 class="header__title">Social Media Sentiment Analysis Dashboard</h1>
+                <nav class="nav">
+                    <button class="nav__tab nav__tab--active" data-tab="dashboard">Dashboard</button>
+                    <button class="nav__tab" data-tab="entity-analysis">Entity Analysis</button>
+                    <button class="nav__tab" data-tab="settings">Settings</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Dashboard View -->
+            <div class="view view--active" id="dashboard-view">
+                <div class="container">
+                    <!-- Overview Metrics -->
+                    <section class="metrics">
+                        <h2 class="section-title">Overview</h2>
+                        <div class="metrics-grid">
+                            <div class="metric-card">
+                                <div class="metric-card__icon">📊</div>
+                                <div class="metric-card__content">
+                                    <h3 class="metric-card__title">Total Tweets</h3>
+                                    <p class="metric-card__value" id="total-tweets">1,000</p>
+                                </div>
+                            </div>
+                            <div class="metric-card metric-card--positive">
+                                <div class="metric-card__icon">😊</div>
+                                <div class="metric-card__content">
+                                    <h3 class="metric-card__title">Positive</h3>
+                                    <p class="metric-card__value" id="positive-percentage">34.8%</p>
+                                </div>
+                            </div>
+                            <div class="metric-card metric-card--negative">
+                                <div class="metric-card__icon">😞</div>
+                                <div class="metric-card__content">
+                                    <h3 class="metric-card__title">Negative</h3>
+                                    <p class="metric-card__value" id="negative-percentage">33.2%</p>
+                                </div>
+                            </div>
+                            <div class="metric-card metric-card--neutral">
+                                <div class="metric-card__icon">😐</div>
+                                <div class="metric-card__content">
+                                    <h3 class="metric-card__title">Neutral</h3>
+                                    <p class="metric-card__value" id="neutral-percentage">32.0%</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Charts Section -->
+                    <section class="charts">
+                        <h2 class="section-title">Analytics</h2>
+                        <div class="charts-grid">
+                            <div class="chart-container">
+                                <h3 class="chart-title">Sentiment Distribution</h3>
+                                <canvas id="sentiment-pie-chart"></canvas>
+                            </div>
+                            <div class="chart-container">
+                                <h3 class="chart-title">Entity Performance</h3>
+                                <canvas id="entity-bar-chart"></canvas>
+                            </div>
+                            <div class="chart-container">
+                                <h3 class="chart-title">Time Trends</h3>
+                                <canvas id="time-trends-chart"></canvas>
+                            </div>
+                            <div class="chart-container">
+                                <h3 class="chart-title">Top Entities by Volume</h3>
+                                <canvas id="top-entities-chart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Data Table Section -->
+                    <section class="data-table-section">
+                        <h2 class="section-title">Recent Tweets</h2>
+                        <div class="table-controls">
+                            <input type="text" id="tweet-search" class="form-control" placeholder="Search tweets..." />
+                            <select id="sentiment-filter" class="form-control">
+                                <option value="">All Sentiments</option>
+                                <option value="Positive">Positive</option>
+                                <option value="Negative">Negative</option>
+                                <option value="Neutral">Neutral</option>
+                            </select>
+                        </div>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th class="sortable" data-sort="timestamp">Date</th>
+                                        <th class="sortable" data-sort="entity">Entity</th>
+                                        <th class="sortable" data-sort="sentiment">Sentiment</th>
+                                        <th>Tweet Content</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tweets-table-body">
+                                    <!-- Table rows will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="pagination">
+                            <button class="btn btn--outline" id="prev-page">Previous</button>
+                            <span id="page-info">Page 1 of 1</span>
+                            <button class="btn btn--outline" id="next-page">Next</button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- Entity Analysis View -->
+            <div class="view" id="entity-analysis-view">
+                <div class="container">
+                    <section class="entity-analysis">
+                        <h2 class="section-title">Entity Analysis</h2>
+                        <div class="entity-controls">
+                            <select id="entity-selector" class="form-control">
+                                <option value="">Select an entity...</option>
+                                <option value="Apple">Apple</option>
+                                <option value="Amazon">Amazon</option>
+                                <option value="Facebook">Facebook</option>
+                                <option value="Google">Google</option>
+                                <option value="Microsoft">Microsoft</option>
+                                <option value="Netflix">Netflix</option>
+                                <option value="OpenAI">OpenAI</option>
+                                <option value="SpaceX">SpaceX</option>
+                                <option value="Tesla">Tesla</option>
+                                <option value="Twitter">Twitter</option>
+                            </select>
+                        </div>
+                        <div class="entity-details" id="entity-details">
+                            <div class="entity-metrics">
+                                <div class="metric-card">
+                                    <h3 class="metric-card__title">Total Mentions</h3>
+                                    <p class="metric-card__value" id="entity-total">-</p>
+                                </div>
+                                <div class="metric-card metric-card--positive">
+                                    <h3 class="metric-card__title">Positive</h3>
+                                    <p class="metric-card__value" id="entity-positive">-</p>
+                                </div>
+                                <div class="metric-card metric-card--negative">
+                                    <h3 class="metric-card__title">Negative</h3>
+                                    <p class="metric-card__value" id="entity-negative">-</p>
+                                </div>
+                                <div class="metric-card metric-card--neutral">
+                                    <h3 class="metric-card__title">Neutral</h3>
+                                    <p class="metric-card__value" id="entity-neutral">-</p>
+                                </div>
+                            </div>
+                            <div class="entity-chart">
+                                <canvas id="entity-sentiment-chart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- Settings View -->
+            <div class="view" id="settings-view">
+                <div class="container">
+                    <section class="settings">
+                        <h2 class="section-title">Settings & Filters</h2>
+                        <div class="settings-grid">
+                            <div class="settings-group">
+                                <h3 class="settings-group__title">Date Range</h3>
+                                <div class="form-group">
+                                    <label class="form-label">Start Date</label>
+                                    <input type="date" id="start-date" class="form-control" value="2025-06-01" />
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">End Date</label>
+                                    <input type="date" id="end-date" class="form-control" value="2025-07-05" />
+                                </div>
+                            </div>
+                            <div class="settings-group">
+                                <h3 class="settings-group__title">Entity Filter</h3>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Apple" checked> Apple
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Amazon" checked> Amazon
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Facebook" checked> Facebook
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Google" checked> Google
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Microsoft" checked> Microsoft
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Netflix" checked> Netflix
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="OpenAI" checked> OpenAI
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="SpaceX" checked> SpaceX
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Tesla" checked> Tesla
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Twitter" checked> Twitter
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="settings-group">
+                                <h3 class="settings-group__title">Sentiment Filter</h3>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Positive" checked> Positive
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Negative" checked> Negative
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="Neutral" checked> Neutral
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="settings-group">
+                                <h3 class="settings-group__title">Export Data</h3>
+                                <button class="btn btn--primary" id="export-csv">Export as CSV</button>
+                                <button class="btn btn--outline" id="export-json">Export as JSON</button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

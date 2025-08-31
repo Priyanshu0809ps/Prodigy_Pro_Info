@@ -1,0 +1,1001 @@
+Tweet_ID,entity,sentiment,Tweet_content,timestamp,date,cleaned_tweet,length,word_count,exclamation_count,question_count,uppercase_count
+tweet_1,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-07-01 04:49:17.998800,2025-07-01,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_2,Tesla,Neutral,Tesla released their annual report. #tesla #tech,2025-06-22 04:49:17.998827,2025-06-22,tesla released their annual report,48,7,0,0,1
+tweet_3,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-19 04:49:17.998838,2025-06-19,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_4,SpaceX,Positive,Great experience with SpaceX. Highly recommend!,2025-06-15 04:49:17.998898,2025-06-15,great experience with spacex highly recommend,47,6,1,0,4
+tweet_5,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-27 04:49:17.998951,2025-06-27,not happy with openais customer service today,47,7,0,0,4
+tweet_6,Apple,Positive,Apple continues to lead the market with excellent products.,2025-07-01 04:49:17.998962,2025-07-01,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_7,Google,Negative,Google really disappointed me with their latest update. #google #tech,2025-07-02 04:49:17.998973,2025-07-02,google really disappointed me with their latest update,69,10,0,0,1
+tweet_8,Netflix,Negative,Netflix has gone downhill lately. Very disappointed.,2025-07-04 04:49:17.998983,2025-07-04,netflix has gone downhill lately very disappointed,52,7,0,0,2
+tweet_9,Twitter,Neutral,Twitter announced their quarterly results today.,2025-06-23 04:49:17.998991,2025-06-23,twitter announced their quarterly results today,48,6,0,0,1
+tweet_10,Tesla,Neutral,Tesla is hosting a conference next month.,2025-06-16 04:49:17.998998,2025-06-16,tesla is hosting a conference next month,41,7,0,0,1
+tweet_11,Netflix,Neutral,Saw Netflix mentioned in the news today.,2025-07-04 04:49:17.999004,2025-07-04,saw netflix mentioned in the news today,40,7,0,0,2
+tweet_12,Google,Negative,Google really disappointed me with their latest update.,2025-06-08 04:49:17.999011,2025-06-08,google really disappointed me with their latest update,55,8,0,0,1
+tweet_13,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-09 04:49:17.999017,2025-06-09,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_14,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-14 04:49:17.999068,2025-06-14,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_15,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-30 04:49:17.999082,2025-06-30,amazon announced their quarterly results today,47,6,0,0,1
+tweet_16,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-23 04:49:17.999090,2025-06-23,saw openai mentioned in the news today,39,7,0,0,4
+tweet_17,Amazon,Neutral,Amazon released their annual report.,2025-06-25 04:49:17.999098,2025-06-25,amazon released their annual report,36,5,0,0,1
+tweet_18,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-23 04:49:17.999467,2025-06-23,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_19,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation!,2025-06-17 04:49:17.999480,2025-06-17,amazon really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_20,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-06 04:49:17.999487,2025-06-06,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_21,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-12 04:49:17.999494,2025-06-12,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_22,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-06-22 04:49:17.999501,2025-06-22,openai is hosting a conference next month,42,7,0,0,3
+tweet_23,SpaceX,Negative,SpaceX needs to fix their issues immediately.,2025-07-01 04:49:17.999507,2025-07-01,spacex needs to fix their issues immediately,45,7,0,0,2
+tweet_24,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-08 04:49:17.999513,2025-06-08,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_25,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-06-22 04:49:17.999520,2025-06-22,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_26,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-21 04:49:17.999552,2025-06-21,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_27,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-07-05 04:49:17.999563,2025-07-05,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_28,Tesla,Neutral,Tesla released their annual report.,2025-06-11 04:49:17.999572,2025-06-11,tesla released their annual report,35,5,0,0,1
+tweet_29,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-21 04:49:17.999580,2025-06-21,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_30,Apple,Neutral,Apple is hosting a conference next month.,2025-06-11 04:49:17.999587,2025-06-11,apple is hosting a conference next month,41,7,0,0,1
+tweet_31,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-26 04:49:17.999594,2025-06-26,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_32,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-11 04:49:17.999600,2025-06-11,saw openai mentioned in the news today,39,7,0,0,4
+tweet_33,Microsoft,Neutral,Microsoft released their annual report.,2025-06-16 04:49:17.999606,2025-06-16,microsoft released their annual report,39,5,0,0,1
+tweet_34,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-24 04:49:17.999613,2025-06-24,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_35,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-06-17 04:49:17.999619,2025-06-17,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_36,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-11 04:49:17.999625,2025-06-11,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_37,OpenAI,Positive,OpenAI really outdid themselves this time. Incredible innovation!,2025-06-05 04:49:17.999631,2025-06-05,openai really outdid themselves this time incredible innovation,65,8,1,0,4
+tweet_38,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-16 04:49:17.999636,2025-06-16,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_39,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-06-13 04:49:17.999642,2025-06-13,great experience with facebook highly recommend,49,6,1,0,3
+tweet_40,Google,Neutral,Google is hosting a conference next month.,2025-06-14 04:49:17.999648,2025-06-14,google is hosting a conference next month,42,7,0,0,1
+tweet_41,Netflix,Negative,Netflix has gone downhill lately. Very disappointed.,2025-06-28 04:49:17.999654,2025-06-28,netflix has gone downhill lately very disappointed,52,7,0,0,2
+tweet_42,Google,Positive,Just tried the latest Google service and I'm impressed! #google #tech,2025-06-18 04:49:17.999661,2025-06-18,just tried the latest google service and im impressed,69,11,1,0,3
+tweet_43,Google,Neutral,Saw Google mentioned in the news today. #google #tech,2025-06-13 04:49:17.999668,2025-06-13,saw google mentioned in the news today,53,9,0,0,2
+tweet_44,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-08 04:49:17.999674,2025-06-08,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_45,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-06-14 04:49:17.999679,2025-06-14,great experience with netflix highly recommend,48,6,1,0,3
+tweet_46,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-06 04:49:17.999685,2025-06-06,great experience with twitter highly recommend,48,6,1,0,3
+tweet_47,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-06-20 04:49:17.999690,2025-06-20,update spacex stock price changed today,41,6,0,0,3
+tweet_48,Facebook,Positive,Love the new Facebook product! Amazing features and great design. #facebook #tech,2025-06-22 04:49:17.999697,2025-06-22,love the new facebook product amazing features and great design,81,12,1,0,3
+tweet_49,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-06-12 04:49:17.999702,2025-06-12,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_50,Apple,Neutral,Apple announced their quarterly results today. #apple #tech,2025-06-12 04:49:17.999715,2025-06-12,apple announced their quarterly results today,59,8,0,0,1
+tweet_51,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-06-18 04:49:17.999721,2025-06-18,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_52,Twitter,Positive,Twitter continues to lead the market with excellent products.,2025-06-21 04:49:17.999726,2025-06-21,twitter continues to lead the market with excellent products,61,9,0,0,1
+tweet_53,Google,Positive,Google continues to lead the market with excellent products.,2025-06-08 04:49:17.999732,2025-06-08,google continues to lead the market with excellent products,60,9,0,0,1
+tweet_54,OpenAI,Positive,Love the new OpenAI product! Amazing features and great design.,2025-06-18 04:49:17.999738,2025-06-18,love the new openai product amazing features and great design,63,10,1,0,5
+tweet_55,Apple,Positive,Apple really outdid themselves this time. Incredible innovation!,2025-06-20 04:49:17.999744,2025-06-20,apple really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_56,Twitter,Positive,Twitter continues to lead the market with excellent products.,2025-06-30 04:49:17.999749,2025-06-30,twitter continues to lead the market with excellent products,61,9,0,0,1
+tweet_57,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-10 04:49:17.999755,2025-06-10,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_58,Twitter,Negative,Terrible experience with Twitter. Won't recommend.,2025-06-12 04:49:17.999761,2025-06-12,terrible experience with twitter wont recommend,50,6,0,0,3
+tweet_59,OpenAI,Neutral,Update: OpenAI stock price changed today.,2025-06-26 04:49:17.999767,2025-06-26,update openai stock price changed today,41,6,0,0,4
+tweet_60,Google,Positive,Great experience with Google. Highly recommend!,2025-07-04 04:49:17.999772,2025-07-04,great experience with google highly recommend,47,6,1,0,3
+tweet_61,Netflix,Positive,Love the new Netflix product! Amazing features and great design.,2025-06-19 04:49:17.999778,2025-06-19,love the new netflix product amazing features and great design,64,10,1,0,3
+tweet_62,OpenAI,Positive,Love the new OpenAI product! Amazing features and great design.,2025-07-03 04:49:17.999784,2025-07-03,love the new openai product amazing features and great design,63,10,1,0,5
+tweet_63,Microsoft,Positive,Great experience with Microsoft. Highly recommend! #microsoft #tech,2025-06-08 04:49:17.999790,2025-06-08,great experience with microsoft highly recommend,67,8,1,0,3
+tweet_64,Google,Negative,Google really disappointed me with their latest update.,2025-06-17 04:49:17.999796,2025-06-17,google really disappointed me with their latest update,55,8,0,0,1
+tweet_65,Google,Neutral,Google released their annual report. #google #tech,2025-07-03 04:49:17.999802,2025-07-03,google released their annual report,50,7,0,0,1
+tweet_66,Facebook,Neutral,Facebook released their annual report.,2025-06-25 04:49:17.999809,2025-06-25,facebook released their annual report,38,5,0,0,1
+tweet_67,Amazon,Positive,Just tried the latest Amazon service and I'm impressed!,2025-06-23 04:49:17.999819,2025-06-23,just tried the latest amazon service and im impressed,55,9,1,0,3
+tweet_68,Microsoft,Neutral,Microsoft is hosting a conference next month.,2025-06-06 04:49:17.999825,2025-06-06,microsoft is hosting a conference next month,45,7,0,0,1
+tweet_69,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-17 04:49:17.999831,2025-06-17,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_70,Tesla,Positive,Great experience with Tesla. Highly recommend!,2025-06-27 04:49:17.999837,2025-06-27,great experience with tesla highly recommend,46,6,1,0,3
+tweet_71,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-24 04:49:17.999843,2025-06-24,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_72,Amazon,Positive,Amazon continues to lead the market with excellent products.,2025-06-13 04:49:17.999853,2025-06-13,amazon continues to lead the market with excellent products,60,9,0,0,1
+tweet_73,Amazon,Neutral,Amazon released their annual report. #amazon #tech,2025-06-09 04:49:17.999864,2025-06-09,amazon released their annual report,50,7,0,0,1
+tweet_74,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-07-01 04:49:17.999870,2025-07-01,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_75,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-07-01 04:49:17.999876,2025-07-01,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_76,Amazon,Negative,Amazon has gone downhill lately. Very disappointed.,2025-06-25 04:49:17.999881,2025-06-25,amazon has gone downhill lately very disappointed,51,7,0,0,2
+tweet_77,Google,Neutral,Google is hosting a conference next month.,2025-06-27 04:49:17.999887,2025-06-27,google is hosting a conference next month,42,7,0,0,1
+tweet_78,Apple,Positive,Apple continues to lead the market with excellent products.,2025-07-04 04:49:17.999894,2025-07-04,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_79,Apple,Negative,Not happy with Apple's customer service today.,2025-06-27 04:49:17.999900,2025-06-27,not happy with apples customer service today,46,7,0,0,2
+tweet_80,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-06-22 04:49:17.999906,2025-06-22,update microsoft stock price changed today,44,6,0,0,2
+tweet_81,OpenAI,Positive,Love the new OpenAI product! Amazing features and great design. #openai #tech,2025-06-07 04:49:17.999915,2025-06-07,love the new openai product amazing features and great design,77,12,1,0,5
+tweet_82,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-17 04:49:17.999922,2025-06-17,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_83,OpenAI,Positive,OpenAI continues to lead the market with excellent products.,2025-06-26 04:49:17.999928,2025-06-26,openai continues to lead the market with excellent products,60,9,0,0,3
+tweet_84,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-28 04:49:17.999934,2025-06-28,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_85,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-22 04:49:17.999940,2025-06-22,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_86,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-28 04:49:17.999946,2025-06-28,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_87,Microsoft,Positive,Microsoft continues to lead the market with excellent products. #microsoft #tech,2025-06-12 04:49:17.999952,2025-06-12,microsoft continues to lead the market with excellent products,80,11,0,0,1
+tweet_88,Netflix,Negative,Not happy with Netflix's customer service today.,2025-06-10 04:49:17.999959,2025-06-10,not happy with netflixs customer service today,48,7,0,0,2
+tweet_89,Tesla,Negative,Tesla really disappointed me with their latest update.,2025-06-28 04:49:17.999965,2025-06-28,tesla really disappointed me with their latest update,54,8,0,0,1
+tweet_90,Google,Negative,Google needs to fix their issues immediately.,2025-06-10 04:49:17.999973,2025-06-10,google needs to fix their issues immediately,45,7,0,0,1
+tweet_91,Google,Positive,Love the new Google product! Amazing features and great design.,2025-06-23 04:49:17.999981,2025-06-23,love the new google product amazing features and great design,63,10,1,0,3
+tweet_92,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-27 04:49:17.999987,2025-06-27,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_93,Netflix,Neutral,Netflix released their annual report.,2025-06-09 04:49:17.999992,2025-06-09,netflix released their annual report,37,5,0,0,1
+tweet_94,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-27 04:49:17.999998,2025-06-27,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_95,Microsoft,Neutral,Microsoft is hosting a conference next month. #microsoft #tech,2025-06-16 04:49:18.000004,2025-06-16,microsoft is hosting a conference next month,62,9,0,0,1
+tweet_96,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-06-19 04:49:18.000010,2025-06-19,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_97,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-07-04 04:49:18.000015,2025-07-04,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_98,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-06-18 04:49:18.000020,2025-06-18,great experience with facebook highly recommend,49,6,1,0,3
+tweet_99,Google,Negative,Terrible experience with Google. Won't recommend. #google #tech,2025-06-14 04:49:18.000026,2025-06-14,terrible experience with google wont recommend,63,8,0,0,3
+tweet_100,Netflix,Neutral,Netflix is hosting a conference next month.,2025-07-02 04:49:18.000032,2025-07-02,netflix is hosting a conference next month,43,7,0,0,1
+tweet_101,Amazon,Neutral,Amazon is hosting a conference next month.,2025-06-25 04:49:18.000038,2025-06-25,amazon is hosting a conference next month,42,7,0,0,1
+tweet_102,Facebook,Neutral,Facebook is hosting a conference next month.,2025-06-29 04:49:18.000043,2025-06-29,facebook is hosting a conference next month,44,7,0,0,1
+tweet_103,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-07 04:49:18.000053,2025-06-07,update facebook stock price changed today,43,6,0,0,2
+tweet_104,Microsoft,Neutral,Microsoft released their annual report.,2025-06-18 04:49:18.000059,2025-06-18,microsoft released their annual report,39,5,0,0,1
+tweet_105,Apple,Negative,Apple needs to fix their issues immediately.,2025-06-10 04:49:18.000069,2025-06-10,apple needs to fix their issues immediately,44,7,0,0,1
+tweet_106,SpaceX,Neutral,SpaceX is hosting a conference next month.,2025-06-21 04:49:18.000078,2025-06-21,spacex is hosting a conference next month,42,7,0,0,2
+tweet_107,Google,Neutral,Update: Google stock price changed today.,2025-06-05 04:49:18.000084,2025-06-05,update google stock price changed today,41,6,0,0,2
+tweet_108,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-14 04:49:18.000090,2025-06-14,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_109,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-11 04:49:18.000095,2025-06-11,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_110,Google,Neutral,Google is hosting a conference next month.,2025-06-29 04:49:18.000101,2025-06-29,google is hosting a conference next month,42,7,0,0,1
+tweet_111,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-20 04:49:18.000106,2025-06-20,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_112,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-15 04:49:18.000112,2025-06-15,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_113,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-28 04:49:18.000121,2025-06-28,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_114,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-08 04:49:18.000128,2025-06-08,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_115,Tesla,Negative,Not happy with Tesla's customer service today.,2025-06-05 04:49:18.000134,2025-06-05,not happy with teslas customer service today,46,7,0,0,2
+tweet_116,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-06 04:49:18.000139,2025-06-06,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_117,Tesla,Negative,Not happy with Tesla's customer service today.,2025-06-14 04:49:18.000144,2025-06-14,not happy with teslas customer service today,46,7,0,0,2
+tweet_118,OpenAI,Neutral,OpenAI released their annual report.,2025-06-11 04:49:18.000150,2025-06-11,openai released their annual report,36,5,0,0,3
+tweet_119,Twitter,Neutral,Twitter released their annual report.,2025-06-06 04:49:18.000155,2025-06-06,twitter released their annual report,37,5,0,0,1
+tweet_120,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-20 04:49:18.000161,2025-06-20,not happy with openais customer service today,47,7,0,0,4
+tweet_121,Twitter,Negative,Not happy with Twitter's customer service today.,2025-06-27 04:49:18.000166,2025-06-27,not happy with twitters customer service today,48,7,0,0,2
+tweet_122,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-07-03 04:49:18.000172,2025-07-03,not happy with openais customer service today,47,7,0,0,4
+tweet_123,Amazon,Positive,Just tried the latest Amazon service and I'm impressed!,2025-06-07 04:49:18.000178,2025-06-07,just tried the latest amazon service and im impressed,55,9,1,0,3
+tweet_124,OpenAI,Positive,OpenAI really outdid themselves this time. Incredible innovation!,2025-06-23 04:49:18.000183,2025-06-23,openai really outdid themselves this time incredible innovation,65,8,1,0,4
+tweet_125,Microsoft,Neutral,Saw Microsoft mentioned in the news today. #microsoft #tech,2025-06-22 04:49:18.000189,2025-06-22,saw microsoft mentioned in the news today,59,9,0,0,2
+tweet_126,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-29 04:49:18.000195,2025-06-29,update netflix stock price changed today,42,6,0,0,2
+tweet_127,Facebook,Negative,Facebook has gone downhill lately. Very disappointed.,2025-07-05 04:49:18.000201,2025-07-05,facebook has gone downhill lately very disappointed,53,7,0,0,2
+tweet_128,SpaceX,Negative,Terrible experience with SpaceX. Won't recommend. #spacex #tech,2025-06-24 04:49:18.000207,2025-06-24,terrible experience with spacex wont recommend,63,8,0,0,4
+tweet_129,Amazon,Negative,Terrible experience with Amazon. Won't recommend.,2025-06-12 04:49:18.000212,2025-06-12,terrible experience with amazon wont recommend,49,6,0,0,3
+tweet_130,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-27 04:49:18.000225,2025-06-27,saw openai mentioned in the news today,39,7,0,0,4
+tweet_131,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-14 04:49:18.000230,2025-06-14,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_132,Facebook,Neutral,Saw Facebook mentioned in the news today.,2025-06-06 04:49:18.000236,2025-06-06,saw facebook mentioned in the news today,41,7,0,0,2
+tweet_133,Microsoft,Neutral,Microsoft released their annual report. #microsoft #tech,2025-06-23 04:49:18.000242,2025-06-23,microsoft released their annual report,56,7,0,0,1
+tweet_134,SpaceX,Neutral,SpaceX announced their quarterly results today. #spacex #tech,2025-06-22 04:49:18.000248,2025-06-22,spacex announced their quarterly results today,61,8,0,0,2
+tweet_135,Microsoft,Negative,Not happy with Microsoft's customer service today. #microsoft #tech,2025-06-23 04:49:18.000557,2025-06-23,not happy with microsofts customer service today,67,9,0,0,2
+tweet_136,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-11 04:49:18.000569,2025-06-11,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_137,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-07-03 04:49:18.000577,2025-07-03,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_138,Twitter,Positive,Great experience with Twitter. Highly recommend! #twitter #tech,2025-06-05 04:49:18.000583,2025-06-05,great experience with twitter highly recommend,63,8,1,0,3
+tweet_139,Netflix,Positive,Love the new Netflix product! Amazing features and great design.,2025-06-15 04:49:18.000593,2025-06-15,love the new netflix product amazing features and great design,64,10,1,0,3
+tweet_140,Apple,Positive,Apple really outdid themselves this time. Incredible innovation!,2025-07-05 04:49:18.000600,2025-07-05,apple really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_141,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-14 04:49:18.000605,2025-06-14,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_142,Tesla,Neutral,Saw Tesla mentioned in the news today.,2025-06-27 04:49:18.000614,2025-06-27,saw tesla mentioned in the news today,38,7,0,0,2
+tweet_143,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-06-12 04:49:18.000624,2025-06-12,great experience with netflix highly recommend,48,6,1,0,3
+tweet_144,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-07-05 04:49:18.000640,2025-07-05,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_145,Amazon,Neutral,Update: Amazon stock price changed today.,2025-06-13 04:49:18.000654,2025-06-13,update amazon stock price changed today,41,6,0,0,2
+tweet_146,Google,Positive,Great experience with Google. Highly recommend!,2025-06-15 04:49:18.000665,2025-06-15,great experience with google highly recommend,47,6,1,0,3
+tweet_147,Google,Positive,Just tried the latest Google service and I'm impressed!,2025-06-16 04:49:18.000674,2025-06-16,just tried the latest google service and im impressed,55,9,1,0,3
+tweet_148,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-22 04:49:18.000684,2025-06-22,tesla announced their quarterly results today,46,6,0,0,1
+tweet_149,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-07-05 04:49:18.000693,2025-07-05,great experience with netflix highly recommend,48,6,1,0,3
+tweet_150,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-24 04:49:18.000704,2025-06-24,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_151,Twitter,Neutral,Saw Twitter mentioned in the news today.,2025-06-12 04:49:18.000714,2025-06-12,saw twitter mentioned in the news today,40,7,0,0,2
+tweet_152,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-06-06 04:49:18.000724,2025-06-06,openai is hosting a conference next month,42,7,0,0,3
+tweet_153,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend.,2025-06-12 04:49:18.000735,2025-06-12,terrible experience with openai wont recommend,49,6,0,0,5
+tweet_154,SpaceX,Negative,SpaceX needs to fix their issues immediately.,2025-06-09 04:49:18.000743,2025-06-09,spacex needs to fix their issues immediately,45,7,0,0,2
+tweet_155,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-21 04:49:18.000748,2025-06-21,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_156,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-06-20 04:49:18.000759,2025-06-20,update spacex stock price changed today,41,6,0,0,3
+tweet_157,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-10 04:49:18.000764,2025-06-10,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_158,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-13 04:49:18.000770,2025-06-13,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_159,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-29 04:49:18.000775,2025-06-29,amazon announced their quarterly results today,47,6,0,0,1
+tweet_160,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-11 04:49:18.000781,2025-06-11,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_161,Google,Neutral,Update: Google stock price changed today.,2025-06-20 04:49:18.000786,2025-06-20,update google stock price changed today,41,6,0,0,2
+tweet_162,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-23 04:49:18.000792,2025-06-23,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_163,Google,Negative,Google has gone downhill lately. Very disappointed.,2025-06-18 04:49:18.000798,2025-06-18,google has gone downhill lately very disappointed,51,7,0,0,2
+tweet_164,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend.,2025-06-18 04:49:18.000803,2025-06-18,terrible experience with openai wont recommend,49,6,0,0,5
+tweet_165,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-06-27 04:49:18.000808,2025-06-27,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_166,Google,Positive,Google really outdid themselves this time. Incredible innovation!,2025-06-12 04:49:18.000814,2025-06-12,google really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_167,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-12 04:49:18.000825,2025-06-12,saw openai mentioned in the news today,39,7,0,0,4
+tweet_168,Twitter,Negative,Twitter has gone downhill lately. Very disappointed.,2025-06-19 04:49:18.000831,2025-06-19,twitter has gone downhill lately very disappointed,52,7,0,0,2
+tweet_169,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-26 04:49:18.000836,2025-06-26,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_170,Google,Negative,Not happy with Google's customer service today.,2025-06-13 04:49:18.000841,2025-06-13,not happy with googles customer service today,47,7,0,0,2
+tweet_171,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed! #openai #tech,2025-07-04 04:49:18.000847,2025-07-04,just tried the latest openai service and im impressed,69,11,1,0,5
+tweet_172,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-11 04:49:18.000853,2025-06-11,not happy with openais customer service today,47,7,0,0,4
+tweet_173,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-20 04:49:18.000858,2025-06-20,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_174,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-07-04 04:49:18.000864,2025-07-04,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_175,Amazon,Negative,Amazon really disappointed me with their latest update.,2025-06-23 04:49:18.000869,2025-06-23,amazon really disappointed me with their latest update,55,8,0,0,1
+tweet_176,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-07-04 04:49:18.000874,2025-07-04,great experience with twitter highly recommend,48,6,1,0,3
+tweet_177,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-07-03 04:49:18.000884,2025-07-03,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_178,Google,Positive,Great experience with Google. Highly recommend!,2025-06-16 04:49:18.000890,2025-06-16,great experience with google highly recommend,47,6,1,0,3
+tweet_179,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-23 04:49:18.000895,2025-06-23,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_180,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-06-22 04:49:18.000901,2025-06-22,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_181,Amazon,Neutral,Amazon released their annual report. #amazon #tech,2025-06-05 04:49:18.000907,2025-06-05,amazon released their annual report,50,7,0,0,1
+tweet_182,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-07-03 04:49:18.000912,2025-07-03,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_183,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-30 04:49:18.000918,2025-06-30,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_184,Apple,Negative,Terrible experience with Apple. Won't recommend.,2025-06-20 04:49:18.000923,2025-06-20,terrible experience with apple wont recommend,48,6,0,0,3
+tweet_185,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation!,2025-06-26 04:49:18.000928,2025-06-26,amazon really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_186,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-06-10 04:49:18.000934,2025-06-10,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_187,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-18 04:49:18.000940,2025-06-18,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_188,Google,Neutral,Saw Google mentioned in the news today.,2025-06-09 04:49:18.000945,2025-06-09,saw google mentioned in the news today,39,7,0,0,2
+tweet_189,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-26 04:49:18.000950,2025-06-26,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_190,SpaceX,Neutral,SpaceX released their annual report.,2025-06-21 04:49:18.000956,2025-06-21,spacex released their annual report,36,5,0,0,2
+tweet_191,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-05 04:49:18.000961,2025-06-05,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_192,Amazon,Neutral,Amazon released their annual report.,2025-07-03 04:49:18.000966,2025-07-03,amazon released their annual report,36,5,0,0,1
+tweet_193,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-16 04:49:18.000976,2025-06-16,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_194,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-06-14 04:49:18.000982,2025-06-14,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_195,SpaceX,Neutral,SpaceX announced their quarterly results today.,2025-06-14 04:49:18.000988,2025-06-14,spacex announced their quarterly results today,47,6,0,0,2
+tweet_196,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-30 04:49:18.000993,2025-06-30,amazon announced their quarterly results today,47,6,0,0,1
+tweet_197,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-30 04:49:18.000998,2025-06-30,update twitter stock price changed today,42,6,0,0,2
+tweet_198,SpaceX,Negative,Terrible experience with SpaceX. Won't recommend.,2025-06-20 04:49:18.001086,2025-06-20,terrible experience with spacex wont recommend,49,6,0,0,4
+tweet_199,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-07-02 04:49:18.001108,2025-07-02,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_200,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-26 04:49:18.001121,2025-06-26,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_201,Facebook,Neutral,Facebook announced their quarterly results today.,2025-06-25 04:49:18.001134,2025-06-25,facebook announced their quarterly results today,49,6,0,0,1
+tweet_202,Amazon,Negative,Amazon really disappointed me with their latest update.,2025-06-23 04:49:18.001146,2025-06-23,amazon really disappointed me with their latest update,55,8,0,0,1
+tweet_203,OpenAI,Positive,Great experience with OpenAI. Highly recommend!,2025-07-04 04:49:18.001153,2025-07-04,great experience with openai highly recommend,47,6,1,0,5
+tweet_204,Google,Neutral,Google is hosting a conference next month.,2025-06-20 04:49:18.001159,2025-06-20,google is hosting a conference next month,42,7,0,0,1
+tweet_205,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-07-01 04:49:18.001164,2025-07-01,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_206,Amazon,Negative,Terrible experience with Amazon. Won't recommend.,2025-06-15 04:49:18.001170,2025-06-15,terrible experience with amazon wont recommend,49,6,0,0,3
+tweet_207,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-07-05 04:49:18.001176,2025-07-05,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_208,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-09 04:49:18.001181,2025-06-09,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_209,Tesla,Negative,Tesla really disappointed me with their latest update.,2025-07-01 04:49:18.001505,2025-07-01,tesla really disappointed me with their latest update,54,8,0,0,1
+tweet_210,Twitter,Neutral,Twitter is hosting a conference next month.,2025-06-27 04:49:18.001512,2025-06-27,twitter is hosting a conference next month,43,7,0,0,1
+tweet_211,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-06-18 04:49:18.001517,2025-06-18,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_212,Microsoft,Negative,Not happy with Microsoft's customer service today.,2025-06-19 04:49:18.001523,2025-06-19,not happy with microsofts customer service today,50,7,0,0,2
+tweet_213,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed!,2025-06-08 04:49:18.001566,2025-06-08,just tried the latest microsoft service and im impressed,58,9,1,0,3
+tweet_214,Facebook,Negative,Facebook has gone downhill lately. Very disappointed.,2025-07-05 04:49:18.001575,2025-07-05,facebook has gone downhill lately very disappointed,53,7,0,0,2
+tweet_215,Amazon,Neutral,Amazon is hosting a conference next month.,2025-06-17 04:49:18.001582,2025-06-17,amazon is hosting a conference next month,42,7,0,0,1
+tweet_216,Twitter,Positive,Twitter continues to lead the market with excellent products.,2025-06-24 04:49:18.001589,2025-06-24,twitter continues to lead the market with excellent products,61,9,0,0,1
+tweet_217,Netflix,Neutral,Netflix released their annual report.,2025-06-06 04:49:18.001596,2025-06-06,netflix released their annual report,37,5,0,0,1
+tweet_218,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-06-28 04:49:18.001602,2025-06-28,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_219,Facebook,Positive,Just tried the latest Facebook service and I'm impressed!,2025-06-13 04:49:18.001607,2025-06-13,just tried the latest facebook service and im impressed,57,9,1,0,3
+tweet_220,Facebook,Negative,Not happy with Facebook's customer service today.,2025-07-04 04:49:18.001614,2025-07-04,not happy with facebooks customer service today,49,7,0,0,2
+tweet_221,Microsoft,Neutral,Microsoft released their annual report.,2025-07-02 04:49:18.001620,2025-07-02,microsoft released their annual report,39,5,0,0,1
+tweet_222,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-07-05 04:49:18.001626,2025-07-05,great experience with twitter highly recommend,48,6,1,0,3
+tweet_223,Microsoft,Negative,Not happy with Microsoft's customer service today. #microsoft #tech,2025-06-10 04:49:18.001633,2025-06-10,not happy with microsofts customer service today,67,9,0,0,2
+tweet_224,Amazon,Negative,Amazon has gone downhill lately. Very disappointed.,2025-06-15 04:49:18.001639,2025-06-15,amazon has gone downhill lately very disappointed,51,7,0,0,2
+tweet_225,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-25 04:49:18.001645,2025-06-25,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_226,Twitter,Neutral,Twitter announced their quarterly results today.,2025-06-28 04:49:18.001651,2025-06-28,twitter announced their quarterly results today,48,6,0,0,1
+tweet_227,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-07-02 04:49:18.001657,2025-07-02,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_228,Tesla,Negative,Not happy with Tesla's customer service today.,2025-06-07 04:49:18.001663,2025-06-07,not happy with teslas customer service today,46,7,0,0,2
+tweet_229,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-26 04:49:18.001668,2025-06-26,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_230,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-06-19 04:49:18.001679,2025-06-19,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_231,Facebook,Neutral,Saw Facebook mentioned in the news today.,2025-07-03 04:49:18.001685,2025-07-03,saw facebook mentioned in the news today,41,7,0,0,2
+tweet_232,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-06-20 04:49:18.001691,2025-06-20,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_233,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-27 04:49:18.001696,2025-06-27,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_234,Twitter,Negative,Twitter really disappointed me with their latest update.,2025-06-21 04:49:18.001702,2025-06-21,twitter really disappointed me with their latest update,56,8,0,0,1
+tweet_235,Amazon,Neutral,Amazon released their annual report.,2025-06-21 04:49:18.001708,2025-06-21,amazon released their annual report,36,5,0,0,1
+tweet_236,Netflix,Neutral,Netflix is hosting a conference next month.,2025-06-22 04:49:18.001714,2025-06-22,netflix is hosting a conference next month,43,7,0,0,1
+tweet_237,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-23 04:49:18.001720,2025-06-23,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_238,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-06-24 04:49:18.001726,2025-06-24,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_239,SpaceX,Negative,SpaceX needs to fix their issues immediately. #spacex #tech,2025-06-09 04:49:18.001732,2025-06-09,spacex needs to fix their issues immediately,59,9,0,0,2
+tweet_240,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-14 04:49:18.001737,2025-06-14,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_241,Apple,Neutral,Update: Apple stock price changed today.,2025-06-07 04:49:18.001751,2025-06-07,update apple stock price changed today,40,6,0,0,2
+tweet_242,Amazon,Positive,Great experience with Amazon. Highly recommend!,2025-06-28 04:49:18.001757,2025-06-28,great experience with amazon highly recommend,47,6,1,0,3
+tweet_243,Google,Neutral,Google is hosting a conference next month.,2025-06-12 04:49:18.001762,2025-06-12,google is hosting a conference next month,42,7,0,0,1
+tweet_244,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-15 04:49:18.001768,2025-06-15,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_245,Apple,Negative,Terrible experience with Apple. Won't recommend. #apple #tech,2025-06-24 04:49:18.001775,2025-06-24,terrible experience with apple wont recommend,61,8,0,0,3
+tweet_246,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed!,2025-06-22 04:49:18.001781,2025-06-22,just tried the latest microsoft service and im impressed,58,9,1,0,3
+tweet_247,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-07 04:49:18.001786,2025-06-07,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_248,Netflix,Neutral,Netflix released their annual report.,2025-06-09 04:49:18.001794,2025-06-09,netflix released their annual report,37,5,0,0,1
+tweet_249,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-26 04:49:18.001800,2025-06-26,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_250,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-07-01 04:49:18.001806,2025-07-01,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_251,Google,Neutral,Update: Google stock price changed today.,2025-06-10 04:49:18.001813,2025-06-10,update google stock price changed today,41,6,0,0,2
+tweet_252,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-07-05 04:49:18.001818,2025-07-05,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_253,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-14 04:49:18.001824,2025-06-14,amazon announced their quarterly results today,47,6,0,0,1
+tweet_254,Amazon,Neutral,Update: Amazon stock price changed today.,2025-06-05 04:49:18.001829,2025-06-05,update amazon stock price changed today,41,6,0,0,2
+tweet_255,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-06-16 04:49:18.001835,2025-06-16,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_256,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-07-03 04:49:18.001840,2025-07-03,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_257,Twitter,Neutral,Twitter is hosting a conference next month.,2025-07-02 04:49:18.001847,2025-07-02,twitter is hosting a conference next month,43,7,0,0,1
+tweet_258,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-20 04:49:18.001852,2025-06-20,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_259,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-07-01 04:49:18.001862,2025-07-01,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_260,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-06-12 04:49:18.001868,2025-06-12,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_261,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-07-01 04:49:18.001874,2025-07-01,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_262,Facebook,Neutral,Facebook announced their quarterly results today.,2025-06-16 04:49:18.001884,2025-06-16,facebook announced their quarterly results today,49,6,0,0,1
+tweet_263,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-29 04:49:18.001890,2025-06-29,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_264,Twitter,Negative,Not happy with Twitter's customer service today.,2025-07-02 04:49:18.001896,2025-07-02,not happy with twitters customer service today,48,7,0,0,2
+tweet_265,Netflix,Neutral,Netflix is hosting a conference next month. #netflix #tech,2025-06-27 04:49:18.001903,2025-06-27,netflix is hosting a conference next month,58,9,0,0,1
+tweet_266,Google,Positive,Google continues to lead the market with excellent products. #google #tech,2025-06-29 04:49:18.001909,2025-06-29,google continues to lead the market with excellent products,74,11,0,0,1
+tweet_267,SpaceX,Positive,Love the new SpaceX product! Amazing features and great design.,2025-06-28 04:49:18.001915,2025-06-28,love the new spacex product amazing features and great design,63,10,1,0,4
+tweet_268,Microsoft,Neutral,Saw Microsoft mentioned in the news today. #microsoft #tech,2025-06-11 04:49:18.001922,2025-06-11,saw microsoft mentioned in the news today,59,9,0,0,2
+tweet_269,OpenAI,Positive,Great experience with OpenAI. Highly recommend!,2025-06-08 04:49:18.001930,2025-06-08,great experience with openai highly recommend,47,6,1,0,5
+tweet_270,Google,Negative,Not happy with Google's customer service today.,2025-06-16 04:49:18.001939,2025-06-16,not happy with googles customer service today,47,7,0,0,2
+tweet_271,Apple,Negative,Not happy with Apple's customer service today.,2025-06-18 04:49:18.001945,2025-06-18,not happy with apples customer service today,46,7,0,0,2
+tweet_272,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-07-05 04:49:18.001951,2025-07-05,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_273,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed!,2025-06-28 04:49:18.001961,2025-06-28,just tried the latest microsoft service and im impressed,58,9,1,0,3
+tweet_274,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-07-04 04:49:18.001967,2025-07-04,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_275,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-06-12 04:49:18.001976,2025-06-12,update microsoft stock price changed today,44,6,0,0,2
+tweet_276,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-19 04:49:18.001982,2025-06-19,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_277,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-05 04:49:18.001988,2025-06-05,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_278,SpaceX,Positive,Great experience with SpaceX. Highly recommend!,2025-06-15 04:49:18.001994,2025-06-15,great experience with spacex highly recommend,47,6,1,0,4
+tweet_279,Apple,Positive,Apple continues to lead the market with excellent products.,2025-06-22 04:49:18.001999,2025-06-22,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_280,Tesla,Negative,Terrible experience with Tesla. Won't recommend. #tesla #tech,2025-07-03 04:49:18.002006,2025-07-03,terrible experience with tesla wont recommend,61,8,0,0,3
+tweet_281,Netflix,Neutral,Saw Netflix mentioned in the news today. #netflix #tech,2025-06-27 04:49:18.002012,2025-06-27,saw netflix mentioned in the news today,55,9,0,0,2
+tweet_282,SpaceX,Neutral,SpaceX released their annual report.,2025-06-25 04:49:18.002017,2025-06-25,spacex released their annual report,36,5,0,0,2
+tweet_283,Facebook,Neutral,Facebook released their annual report.,2025-06-19 04:49:18.002023,2025-06-19,facebook released their annual report,38,5,0,0,1
+tweet_284,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-07-02 04:49:18.002028,2025-07-02,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_285,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-07 04:49:18.002034,2025-06-07,saw openai mentioned in the news today,39,7,0,0,4
+tweet_286,Google,Negative,Google needs to fix their issues immediately.,2025-06-23 04:49:18.002040,2025-06-23,google needs to fix their issues immediately,45,7,0,0,1
+tweet_287,Facebook,Neutral,Facebook announced their quarterly results today.,2025-06-25 04:49:18.002344,2025-06-25,facebook announced their quarterly results today,49,6,0,0,1
+tweet_288,Amazon,Negative,Not happy with Amazon's customer service today.,2025-06-20 04:49:18.002351,2025-06-20,not happy with amazons customer service today,47,7,0,0,2
+tweet_289,Tesla,Positive,Love the new Tesla product! Amazing features and great design. #tesla #tech,2025-07-02 04:49:18.002357,2025-07-02,love the new tesla product amazing features and great design,75,12,1,0,3
+tweet_290,Netflix,Positive,Great experience with Netflix. Highly recommend! #netflix #tech,2025-06-05 04:49:18.002364,2025-06-05,great experience with netflix highly recommend,63,8,1,0,3
+tweet_291,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-06-22 04:49:18.002369,2025-06-22,openai is hosting a conference next month,42,7,0,0,3
+tweet_292,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-12 04:49:18.002379,2025-06-12,update netflix stock price changed today,42,6,0,0,2
+tweet_293,Apple,Negative,Apple has gone downhill lately. Very disappointed.,2025-07-02 04:49:18.002386,2025-07-02,apple has gone downhill lately very disappointed,50,7,0,0,2
+tweet_294,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-20 04:49:18.002391,2025-06-20,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_295,Google,Positive,Just tried the latest Google service and I'm impressed!,2025-06-24 04:49:18.002397,2025-06-24,just tried the latest google service and im impressed,55,9,1,0,3
+tweet_296,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-22 04:49:18.002402,2025-06-22,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_297,OpenAI,Neutral,OpenAI released their annual report.,2025-06-18 04:49:18.002408,2025-06-18,openai released their annual report,36,5,0,0,3
+tweet_298,Apple,Neutral,Apple is hosting a conference next month. #apple #tech,2025-06-27 04:49:18.002414,2025-06-27,apple is hosting a conference next month,54,9,0,0,1
+tweet_299,Amazon,Negative,Amazon needs to fix their issues immediately. #amazon #tech,2025-06-08 04:49:18.002421,2025-06-08,amazon needs to fix their issues immediately,59,9,0,0,1
+tweet_300,Microsoft,Neutral,Update: Microsoft stock price changed today. #microsoft #tech,2025-06-12 04:49:18.002427,2025-06-12,update microsoft stock price changed today,61,8,0,0,2
+tweet_301,Apple,Positive,Great experience with Apple. Highly recommend!,2025-06-22 04:49:18.002433,2025-06-22,great experience with apple highly recommend,46,6,1,0,3
+tweet_302,Twitter,Negative,Not happy with Twitter's customer service today.,2025-06-12 04:49:18.002438,2025-06-12,not happy with twitters customer service today,48,7,0,0,2
+tweet_303,Netflix,Neutral,Netflix released their annual report. #netflix #tech,2025-07-04 04:49:18.002444,2025-07-04,netflix released their annual report,52,7,0,0,1
+tweet_304,Microsoft,Positive,Great experience with Microsoft. Highly recommend! #microsoft #tech,2025-07-03 04:49:18.002454,2025-07-03,great experience with microsoft highly recommend,67,8,1,0,3
+tweet_305,Amazon,Negative,Terrible experience with Amazon. Won't recommend.,2025-06-21 04:49:18.002460,2025-06-21,terrible experience with amazon wont recommend,49,6,0,0,3
+tweet_306,Facebook,Negative,Not happy with Facebook's customer service today.,2025-07-02 04:49:18.002466,2025-07-02,not happy with facebooks customer service today,49,7,0,0,2
+tweet_307,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-14 04:49:18.002471,2025-06-14,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_308,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-07-04 04:49:18.002477,2025-07-04,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_309,Google,Negative,Google has gone downhill lately. Very disappointed. #google #tech,2025-06-29 04:49:18.002483,2025-06-29,google has gone downhill lately very disappointed,65,9,0,0,2
+tweet_310,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation!,2025-06-26 04:49:18.002488,2025-06-26,amazon really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_311,Netflix,Positive,Love the new Netflix product! Amazing features and great design.,2025-06-22 04:49:18.002494,2025-06-22,love the new netflix product amazing features and great design,64,10,1,0,3
+tweet_312,Microsoft,Positive,Microsoft continues to lead the market with excellent products.,2025-06-28 04:49:18.002500,2025-06-28,microsoft continues to lead the market with excellent products,63,9,0,0,1
+tweet_313,OpenAI,Neutral,OpenAI is hosting a conference next month. #openai #tech,2025-06-08 04:49:18.002506,2025-06-08,openai is hosting a conference next month,56,9,0,0,3
+tweet_314,Apple,Negative,Apple really disappointed me with their latest update.,2025-07-03 04:49:18.002511,2025-07-03,apple really disappointed me with their latest update,54,8,0,0,1
+tweet_315,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-13 04:49:18.002517,2025-06-13,update netflix stock price changed today,42,6,0,0,2
+tweet_316,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-05 04:49:18.002523,2025-06-05,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_317,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-06-13 04:49:18.002558,2025-06-13,great experience with netflix highly recommend,48,6,1,0,3
+tweet_318,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-28 04:49:18.002567,2025-06-28,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_319,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-23 04:49:18.002574,2025-06-23,update facebook stock price changed today,43,6,0,0,2
+tweet_320,Amazon,Neutral,Amazon is hosting a conference next month.,2025-06-11 04:49:18.002581,2025-06-11,amazon is hosting a conference next month,42,7,0,0,1
+tweet_321,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-06-19 04:49:18.002588,2025-06-19,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_322,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-05 04:49:18.002594,2025-06-05,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_323,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-29 04:49:18.002605,2025-06-29,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_324,Microsoft,Neutral,Saw Microsoft mentioned in the news today.,2025-06-15 04:49:18.002611,2025-06-15,saw microsoft mentioned in the news today,42,7,0,0,2
+tweet_325,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-17 04:49:18.002617,2025-06-17,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_326,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-06-16 04:49:18.002627,2025-06-16,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_327,Netflix,Neutral,Netflix is hosting a conference next month.,2025-07-03 04:49:18.002634,2025-07-03,netflix is hosting a conference next month,43,7,0,0,1
+tweet_328,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-06-17 04:49:18.002639,2025-06-17,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_329,Apple,Negative,Apple has gone downhill lately. Very disappointed. #apple #tech,2025-06-21 04:49:18.002646,2025-06-21,apple has gone downhill lately very disappointed,63,9,0,0,2
+tweet_330,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-26 04:49:18.002652,2025-06-26,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_331,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-19 04:49:18.002659,2025-06-19,tesla announced their quarterly results today,46,6,0,0,1
+tweet_332,Facebook,Negative,Facebook has gone downhill lately. Very disappointed.,2025-06-10 04:49:18.002665,2025-06-10,facebook has gone downhill lately very disappointed,53,7,0,0,2
+tweet_333,Apple,Negative,Apple has gone downhill lately. Very disappointed.,2025-06-25 04:49:18.002671,2025-06-25,apple has gone downhill lately very disappointed,50,7,0,0,2
+tweet_334,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-07-04 04:49:18.002676,2025-07-04,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_335,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-07-03 04:49:18.002682,2025-07-03,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_336,OpenAI,Neutral,Saw OpenAI mentioned in the news today. #openai #tech,2025-06-13 04:49:18.002692,2025-06-13,saw openai mentioned in the news today,53,9,0,0,4
+tweet_337,Twitter,Negative,Twitter has gone downhill lately. Very disappointed.,2025-06-30 04:49:18.002699,2025-06-30,twitter has gone downhill lately very disappointed,52,7,0,0,2
+tweet_338,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-06-11 04:49:18.002705,2025-06-11,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_339,Netflix,Neutral,Netflix released their annual report. #netflix #tech,2025-06-15 04:49:18.002711,2025-06-15,netflix released their annual report,52,7,0,0,1
+tweet_340,Netflix,Positive,Just tried the latest Netflix service and I'm impressed! #netflix #tech,2025-06-14 04:49:18.002718,2025-06-14,just tried the latest netflix service and im impressed,71,11,1,0,3
+tweet_341,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-06-14 04:49:18.002724,2025-06-14,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_342,SpaceX,Positive,Just tried the latest SpaceX service and I'm impressed! #spacex #tech,2025-06-14 04:49:18.002730,2025-06-14,just tried the latest spacex service and im impressed,69,11,1,0,4
+tweet_343,Microsoft,Negative,Microsoft needs to fix their issues immediately.,2025-06-13 04:49:18.002736,2025-06-13,microsoft needs to fix their issues immediately,48,7,0,0,1
+tweet_344,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-07-03 04:49:18.002742,2025-07-03,great experience with facebook highly recommend,49,6,1,0,3
+tweet_345,Amazon,Neutral,Update: Amazon stock price changed today.,2025-06-25 04:49:18.002748,2025-06-25,update amazon stock price changed today,41,6,0,0,2
+tweet_346,Microsoft,Neutral,Microsoft released their annual report. #microsoft #tech,2025-06-14 04:49:18.002755,2025-06-14,microsoft released their annual report,56,7,0,0,1
+tweet_347,Facebook,Neutral,Facebook is hosting a conference next month. #facebook #tech,2025-06-26 04:49:18.002761,2025-06-26,facebook is hosting a conference next month,60,9,0,0,1
+tweet_348,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed!,2025-06-20 04:49:18.002768,2025-06-20,just tried the latest microsoft service and im impressed,58,9,1,0,3
+tweet_349,Google,Positive,Google really outdid themselves this time. Incredible innovation!,2025-06-26 04:49:18.002773,2025-06-26,google really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_350,Tesla,Neutral,Tesla released their annual report.,2025-06-07 04:49:18.002779,2025-06-07,tesla released their annual report,35,5,0,0,1
+tweet_351,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-16 04:49:18.002785,2025-06-16,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_352,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-06-30 04:49:18.002791,2025-06-30,update microsoft stock price changed today,44,6,0,0,2
+tweet_353,SpaceX,Positive,SpaceX continues to lead the market with excellent products. #spacex #tech,2025-06-24 04:49:18.002798,2025-06-24,spacex continues to lead the market with excellent products,74,11,0,0,2
+tweet_354,Google,Negative,Google has gone downhill lately. Very disappointed.,2025-06-12 04:49:18.002810,2025-06-12,google has gone downhill lately very disappointed,51,7,0,0,2
+tweet_355,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-05 04:49:18.002817,2025-06-05,great experience with twitter highly recommend,48,6,1,0,3
+tweet_356,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-17 04:49:18.002823,2025-06-17,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_357,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-06-19 04:49:18.002828,2025-06-19,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_358,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-10 04:49:18.002838,2025-06-10,not happy with openais customer service today,47,7,0,0,4
+tweet_359,SpaceX,Positive,Just tried the latest SpaceX service and I'm impressed! #spacex #tech,2025-06-20 04:49:18.002863,2025-06-20,just tried the latest spacex service and im impressed,69,11,1,0,4
+tweet_360,Netflix,Neutral,Netflix announced their quarterly results today.,2025-06-19 04:49:18.002870,2025-06-19,netflix announced their quarterly results today,48,6,0,0,1
+tweet_361,Tesla,Negative,Tesla really disappointed me with their latest update.,2025-06-27 04:49:18.002875,2025-06-27,tesla really disappointed me with their latest update,54,8,0,0,1
+tweet_362,Twitter,Neutral,Saw Twitter mentioned in the news today.,2025-07-03 04:49:18.002881,2025-07-03,saw twitter mentioned in the news today,40,7,0,0,2
+tweet_363,Google,Negative,Google needs to fix their issues immediately.,2025-06-22 04:49:18.002887,2025-06-22,google needs to fix their issues immediately,45,7,0,0,1
+tweet_364,Apple,Negative,Apple has gone downhill lately. Very disappointed.,2025-06-23 04:49:18.002892,2025-06-23,apple has gone downhill lately very disappointed,50,7,0,0,2
+tweet_365,Tesla,Negative,Not happy with Tesla's customer service today. #tesla #tech,2025-06-06 04:49:18.002899,2025-06-06,not happy with teslas customer service today,59,9,0,0,2
+tweet_366,Tesla,Neutral,Tesla is hosting a conference next month.,2025-07-01 04:49:18.002904,2025-07-01,tesla is hosting a conference next month,41,7,0,0,1
+tweet_367,Apple,Negative,Terrible experience with Apple. Won't recommend.,2025-07-01 04:49:18.002910,2025-07-01,terrible experience with apple wont recommend,48,6,0,0,3
+tweet_368,Twitter,Negative,Twitter has gone downhill lately. Very disappointed. #twitter #tech,2025-07-03 04:49:18.004022,2025-07-03,twitter has gone downhill lately very disappointed,67,9,0,0,2
+tweet_369,Apple,Negative,Not happy with Apple's customer service today.,2025-06-18 04:49:18.004047,2025-06-18,not happy with apples customer service today,46,7,0,0,2
+tweet_370,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-06-26 04:49:18.004056,2025-06-26,update spacex stock price changed today,41,6,0,0,3
+tweet_371,Google,Negative,Google really disappointed me with their latest update. #google #tech,2025-06-22 04:49:18.004069,2025-06-22,google really disappointed me with their latest update,69,10,0,0,1
+tweet_372,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-07 04:49:18.004076,2025-06-07,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_373,Twitter,Neutral,Twitter released their annual report. #twitter #tech,2025-06-19 04:49:18.004083,2025-06-19,twitter released their annual report,52,7,0,0,1
+tweet_374,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-07-05 04:49:18.004089,2025-07-05,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_375,SpaceX,Negative,Not happy with SpaceX's customer service today.,2025-06-30 04:49:18.004095,2025-06-30,not happy with spacexs customer service today,47,7,0,0,3
+tweet_376,Tesla,Neutral,Tesla is hosting a conference next month. #tesla #tech,2025-06-19 04:49:18.004101,2025-06-19,tesla is hosting a conference next month,54,9,0,0,1
+tweet_377,OpenAI,Neutral,OpenAI released their annual report.,2025-06-23 04:49:18.004107,2025-06-23,openai released their annual report,36,5,0,0,3
+tweet_378,Twitter,Positive,Twitter continues to lead the market with excellent products.,2025-06-27 04:49:18.004113,2025-06-27,twitter continues to lead the market with excellent products,61,9,0,0,1
+tweet_379,Apple,Negative,Apple really disappointed me with their latest update.,2025-06-12 04:49:18.004119,2025-06-12,apple really disappointed me with their latest update,54,8,0,0,1
+tweet_380,Tesla,Neutral,Tesla is hosting a conference next month.,2025-06-24 04:49:18.004124,2025-06-24,tesla is hosting a conference next month,41,7,0,0,1
+tweet_381,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-14 04:49:18.004130,2025-06-14,not happy with openais customer service today,47,7,0,0,4
+tweet_382,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-10 04:49:18.004136,2025-06-10,update twitter stock price changed today,42,6,0,0,2
+tweet_383,Microsoft,Positive,Microsoft continues to lead the market with excellent products. #microsoft #tech,2025-06-29 04:49:18.004143,2025-06-29,microsoft continues to lead the market with excellent products,80,11,0,0,1
+tweet_384,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-26 04:49:18.004149,2025-06-26,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_385,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-07-04 04:49:18.004158,2025-07-04,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_386,Google,Negative,Google needs to fix their issues immediately.,2025-07-04 04:49:18.004165,2025-07-04,google needs to fix their issues immediately,45,7,0,0,1
+tweet_387,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-22 04:49:18.004170,2025-06-22,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_388,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-23 04:49:18.004176,2025-06-23,update facebook stock price changed today,43,6,0,0,2
+tweet_389,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-24 04:49:18.004182,2025-06-24,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_390,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-07-03 04:49:18.004188,2025-07-03,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_391,Facebook,Neutral,Saw Facebook mentioned in the news today.,2025-06-25 04:49:18.004194,2025-06-25,saw facebook mentioned in the news today,41,7,0,0,2
+tweet_392,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-06-26 04:49:18.004200,2025-06-26,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_393,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-21 04:49:18.004205,2025-06-21,update twitter stock price changed today,42,6,0,0,2
+tweet_394,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-06 04:49:18.004211,2025-06-06,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_395,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-10 04:49:18.004217,2025-06-10,update netflix stock price changed today,42,6,0,0,2
+tweet_396,Apple,Positive,Apple continues to lead the market with excellent products.,2025-06-10 04:49:18.004230,2025-06-10,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_397,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-14 04:49:18.004236,2025-06-14,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_398,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation! #twitter #tech,2025-06-11 04:49:18.004242,2025-06-11,twitter really outdid themselves this time incredible innovation,81,10,1,0,2
+tweet_399,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-07-04 04:49:18.004248,2025-07-04,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_400,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-24 04:49:18.004257,2025-06-24,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_401,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-24 04:49:18.004264,2025-06-24,great experience with twitter highly recommend,48,6,1,0,3
+tweet_402,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-07-02 04:49:18.004271,2025-07-02,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_403,Apple,Neutral,Saw Apple mentioned in the news today.,2025-06-23 04:49:18.004277,2025-06-23,saw apple mentioned in the news today,38,7,0,0,2
+tweet_404,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-13 04:49:18.004282,2025-06-13,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_405,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-06 04:49:18.004288,2025-06-06,great experience with twitter highly recommend,48,6,1,0,3
+tweet_406,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-07-03 04:49:18.004294,2025-07-03,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_407,Twitter,Positive,Twitter continues to lead the market with excellent products.,2025-06-10 04:49:18.004300,2025-06-10,twitter continues to lead the market with excellent products,61,9,0,0,1
+tweet_408,Netflix,Neutral,Netflix is hosting a conference next month.,2025-06-18 04:49:18.004305,2025-06-18,netflix is hosting a conference next month,43,7,0,0,1
+tweet_409,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-06-13 04:49:18.004311,2025-06-13,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_410,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-06-29 04:49:18.004317,2025-06-29,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_411,Microsoft,Positive,Microsoft continues to lead the market with excellent products. #microsoft #tech,2025-06-18 04:49:18.004324,2025-06-18,microsoft continues to lead the market with excellent products,80,11,0,0,1
+tweet_412,SpaceX,Negative,Terrible experience with SpaceX. Won't recommend.,2025-06-18 04:49:18.004334,2025-06-18,terrible experience with spacex wont recommend,49,6,0,0,4
+tweet_413,Microsoft,Neutral,Microsoft announced their quarterly results today. #microsoft #tech,2025-06-23 04:49:18.004341,2025-06-23,microsoft announced their quarterly results today,67,8,0,0,1
+tweet_414,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-09 04:49:18.004347,2025-06-09,update twitter stock price changed today,42,6,0,0,2
+tweet_415,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-15 04:49:18.004357,2025-06-15,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_416,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-24 04:49:18.004363,2025-06-24,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_417,Microsoft,Neutral,Microsoft released their annual report.,2025-06-05 04:49:18.004369,2025-06-05,microsoft released their annual report,39,5,0,0,1
+tweet_418,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-07-04 04:49:18.004375,2025-07-04,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_419,Tesla,Neutral,Saw Tesla mentioned in the news today.,2025-06-30 04:49:18.004381,2025-06-30,saw tesla mentioned in the news today,38,7,0,0,2
+tweet_420,Netflix,Neutral,Saw Netflix mentioned in the news today.,2025-06-05 04:49:18.004390,2025-06-05,saw netflix mentioned in the news today,40,7,0,0,2
+tweet_421,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-15 04:49:18.004398,2025-06-15,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_422,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-16 04:49:18.004404,2025-06-16,not happy with openais customer service today,47,7,0,0,4
+tweet_423,OpenAI,Positive,Great experience with OpenAI. Highly recommend!,2025-06-17 04:49:18.004409,2025-06-17,great experience with openai highly recommend,47,6,1,0,5
+tweet_424,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-12 04:49:18.004415,2025-06-12,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_425,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed. #spacex #tech,2025-06-08 04:49:18.004425,2025-06-08,spacex has gone downhill lately very disappointed,65,9,0,0,3
+tweet_426,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-11 04:49:18.004431,2025-06-11,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_427,SpaceX,Negative,Not happy with SpaceX's customer service today.,2025-06-22 04:49:18.004437,2025-06-22,not happy with spacexs customer service today,47,7,0,0,3
+tweet_428,SpaceX,Neutral,SpaceX announced their quarterly results today.,2025-06-15 04:49:18.004442,2025-06-15,spacex announced their quarterly results today,47,6,0,0,2
+tweet_429,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-06-10 04:49:18.004448,2025-06-10,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_430,Facebook,Negative,Terrible experience with Facebook. Won't recommend. #facebook #tech,2025-07-04 04:49:18.004454,2025-07-04,terrible experience with facebook wont recommend,67,8,0,0,3
+tweet_431,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-29 04:49:18.004461,2025-06-29,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_432,Netflix,Neutral,Saw Netflix mentioned in the news today.,2025-06-13 04:49:18.004470,2025-06-13,saw netflix mentioned in the news today,40,7,0,0,2
+tweet_433,Netflix,Neutral,Netflix is hosting a conference next month.,2025-07-01 04:49:18.004476,2025-07-01,netflix is hosting a conference next month,43,7,0,0,1
+tweet_434,Netflix,Neutral,Netflix released their annual report.,2025-06-28 04:49:18.004482,2025-06-28,netflix released their annual report,37,5,0,0,1
+tweet_435,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-07-01 04:49:18.004487,2025-07-01,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_436,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-06-08 04:49:18.004493,2025-06-08,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_437,SpaceX,Negative,Not happy with SpaceX's customer service today.,2025-06-07 04:49:18.004498,2025-06-07,not happy with spacexs customer service today,47,7,0,0,3
+tweet_438,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-06-29 04:49:18.004504,2025-06-29,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_439,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-06-07 04:49:18.004510,2025-06-07,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_440,Amazon,Negative,Amazon really disappointed me with their latest update. #amazon #tech,2025-06-23 04:49:18.004516,2025-06-23,amazon really disappointed me with their latest update,69,10,0,0,1
+tweet_441,OpenAI,Negative,Not happy with OpenAI's customer service today.,2025-06-24 04:49:18.004521,2025-06-24,not happy with openais customer service today,47,7,0,0,4
+tweet_442,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-07 04:49:18.004561,2025-06-07,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_443,Twitter,Negative,Twitter has gone downhill lately. Very disappointed. #twitter #tech,2025-07-02 04:49:18.004572,2025-07-02,twitter has gone downhill lately very disappointed,67,9,0,0,2
+tweet_444,Facebook,Positive,Just tried the latest Facebook service and I'm impressed!,2025-06-11 04:49:18.004580,2025-06-11,just tried the latest facebook service and im impressed,57,9,1,0,3
+tweet_445,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-17 04:49:18.004587,2025-06-17,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_446,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-07-03 04:49:18.004819,2025-07-03,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_447,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-27 04:49:18.004826,2025-06-27,update facebook stock price changed today,43,6,0,0,2
+tweet_448,SpaceX,Neutral,SpaceX released their annual report.,2025-07-02 04:49:18.004832,2025-07-02,spacex released their annual report,36,5,0,0,2
+tweet_449,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-06-24 04:49:18.004838,2025-06-24,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_450,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-06-19 04:49:18.004844,2025-06-19,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_451,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-25 04:49:18.004850,2025-06-25,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_452,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-07 04:49:18.004856,2025-06-07,update twitter stock price changed today,42,6,0,0,2
+tweet_453,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-25 04:49:18.004861,2025-06-25,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_454,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-06-26 04:49:18.004867,2025-06-26,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_455,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-06-18 04:49:18.004873,2025-06-18,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_456,Twitter,Neutral,Twitter released their annual report.,2025-06-09 04:49:18.004878,2025-06-09,twitter released their annual report,37,5,0,0,1
+tweet_457,Apple,Negative,Apple needs to fix their issues immediately.,2025-06-22 04:49:18.004884,2025-06-22,apple needs to fix their issues immediately,44,7,0,0,1
+tweet_458,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-27 04:49:18.004891,2025-06-27,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_459,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-17 04:49:18.004897,2025-06-17,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_460,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-16 04:49:18.004902,2025-06-16,great experience with twitter highly recommend,48,6,1,0,3
+tweet_461,Facebook,Positive,Facebook really outdid themselves this time. Incredible innovation! #facebook #tech,2025-06-05 04:49:18.004909,2025-06-05,facebook really outdid themselves this time incredible innovation,83,10,1,0,2
+tweet_462,Tesla,Positive,Love the new Tesla product! Amazing features and great design.,2025-06-22 04:49:18.004915,2025-06-22,love the new tesla product amazing features and great design,62,10,1,0,3
+tweet_463,Microsoft,Negative,Not happy with Microsoft's customer service today.,2025-06-11 04:49:18.004921,2025-06-11,not happy with microsofts customer service today,50,7,0,0,2
+tweet_464,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-19 04:49:18.004930,2025-06-19,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_465,Google,Neutral,Google is hosting a conference next month.,2025-06-20 04:49:18.004936,2025-06-20,google is hosting a conference next month,42,7,0,0,1
+tweet_466,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-06-21 04:49:18.004942,2025-06-21,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_467,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-06-11 04:49:18.004948,2025-06-11,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_468,Amazon,Neutral,Update: Amazon stock price changed today.,2025-06-28 04:49:18.004954,2025-06-28,update amazon stock price changed today,41,6,0,0,2
+tweet_469,Amazon,Neutral,Amazon is hosting a conference next month.,2025-06-26 04:49:18.004959,2025-06-26,amazon is hosting a conference next month,42,7,0,0,1
+tweet_470,Amazon,Neutral,Saw Amazon mentioned in the news today.,2025-06-20 04:49:18.004966,2025-06-20,saw amazon mentioned in the news today,39,7,0,0,2
+tweet_471,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-06-06 04:49:18.004975,2025-06-06,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_472,Amazon,Negative,Amazon really disappointed me with their latest update.,2025-06-18 04:49:18.004981,2025-06-18,amazon really disappointed me with their latest update,55,8,0,0,1
+tweet_473,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-06-10 04:49:18.004987,2025-06-10,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_474,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-13 04:49:18.004993,2025-06-13,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_475,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-12 04:49:18.004998,2025-06-12,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_476,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-06-27 04:49:18.005003,2025-06-27,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_477,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-06-16 04:49:18.005061,2025-06-16,openai is hosting a conference next month,42,7,0,0,3
+tweet_478,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation! #spacex #tech,2025-06-07 04:49:18.005071,2025-06-07,spacex really outdid themselves this time incredible innovation,79,10,1,0,3
+tweet_479,OpenAI,Positive,OpenAI really outdid themselves this time. Incredible innovation! #openai #tech,2025-06-22 04:49:18.005080,2025-06-22,openai really outdid themselves this time incredible innovation,79,10,1,0,4
+tweet_480,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-11 04:49:18.005087,2025-06-11,update netflix stock price changed today,42,6,0,0,2
+tweet_481,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-06-30 04:49:18.005094,2025-06-30,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_482,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-29 04:49:18.005100,2025-06-29,update facebook stock price changed today,43,6,0,0,2
+tweet_483,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-06 04:49:18.005106,2025-06-06,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_484,Tesla,Neutral,Tesla released their annual report.,2025-06-12 04:49:18.005112,2025-06-12,tesla released their annual report,35,5,0,0,1
+tweet_485,Apple,Positive,Apple continues to lead the market with excellent products.,2025-06-30 04:49:18.005118,2025-06-30,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_486,Apple,Negative,Terrible experience with Apple. Won't recommend.,2025-06-12 04:49:18.005124,2025-06-12,terrible experience with apple wont recommend,48,6,0,0,3
+tweet_487,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-06-16 04:49:18.005130,2025-06-16,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_488,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-15 04:49:18.005136,2025-06-15,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_489,OpenAI,Neutral,Update: OpenAI stock price changed today.,2025-07-01 04:49:18.005141,2025-07-01,update openai stock price changed today,41,6,0,0,4
+tweet_490,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-07-02 04:49:18.005147,2025-07-02,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_491,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-13 04:49:18.005153,2025-06-13,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_492,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed!,2025-06-17 04:49:18.005159,2025-06-17,just tried the latest microsoft service and im impressed,58,9,1,0,3
+tweet_493,Google,Positive,Great experience with Google. Highly recommend!,2025-06-07 04:49:18.005168,2025-06-07,great experience with google highly recommend,47,6,1,0,3
+tweet_494,Facebook,Negative,Facebook has gone downhill lately. Very disappointed.,2025-06-23 04:49:18.005175,2025-06-23,facebook has gone downhill lately very disappointed,53,7,0,0,2
+tweet_495,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-06-06 04:49:18.005181,2025-06-06,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_496,Google,Positive,Just tried the latest Google service and I'm impressed!,2025-06-21 04:49:18.005195,2025-06-21,just tried the latest google service and im impressed,55,9,1,0,3
+tweet_497,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-17 04:49:18.005202,2025-06-17,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_498,Apple,Negative,Apple needs to fix their issues immediately.,2025-07-04 04:49:18.005208,2025-07-04,apple needs to fix their issues immediately,44,7,0,0,1
+tweet_499,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-14 04:49:18.005214,2025-06-14,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_500,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-06-15 04:49:18.005228,2025-06-15,openai is hosting a conference next month,42,7,0,0,3
+tweet_501,Amazon,Negative,Amazon has gone downhill lately. Very disappointed.,2025-06-05 04:49:18.005234,2025-06-05,amazon has gone downhill lately very disappointed,51,7,0,0,2
+tweet_502,Microsoft,Negative,Not happy with Microsoft's customer service today.,2025-06-16 04:49:18.005239,2025-06-16,not happy with microsofts customer service today,50,7,0,0,2
+tweet_503,Netflix,Negative,Netflix has gone downhill lately. Very disappointed.,2025-06-11 04:49:18.005246,2025-06-11,netflix has gone downhill lately very disappointed,52,7,0,0,2
+tweet_504,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-14 04:49:18.005252,2025-06-14,saw openai mentioned in the news today,39,7,0,0,4
+tweet_505,SpaceX,Positive,Great experience with SpaceX. Highly recommend!,2025-06-13 04:49:18.005258,2025-06-13,great experience with spacex highly recommend,47,6,1,0,4
+tweet_506,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-06-09 04:49:18.005264,2025-06-09,great experience with netflix highly recommend,48,6,1,0,3
+tweet_507,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-07-01 04:49:18.005274,2025-07-01,saw openai mentioned in the news today,39,7,0,0,4
+tweet_508,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-06-14 04:49:18.005280,2025-06-14,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_509,Google,Neutral,Google released their annual report.,2025-06-07 04:49:18.005286,2025-06-07,google released their annual report,36,5,0,0,1
+tweet_510,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-19 04:49:18.005292,2025-06-19,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_511,Facebook,Negative,Facebook has gone downhill lately. Very disappointed. #facebook #tech,2025-06-21 04:49:18.005298,2025-06-21,facebook has gone downhill lately very disappointed,69,9,0,0,2
+tweet_512,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-09 04:49:18.005304,2025-06-09,amazon announced their quarterly results today,47,6,0,0,1
+tweet_513,Apple,Neutral,Saw Apple mentioned in the news today.,2025-07-04 04:49:18.005310,2025-07-04,saw apple mentioned in the news today,38,7,0,0,2
+tweet_514,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-07-04 04:49:18.005316,2025-07-04,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_515,Tesla,Negative,Tesla really disappointed me with their latest update.,2025-06-30 04:49:18.005321,2025-06-30,tesla really disappointed me with their latest update,54,8,0,0,1
+tweet_516,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-06-07 04:49:18.005328,2025-06-07,update microsoft stock price changed today,44,6,0,0,2
+tweet_517,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-06-14 04:49:18.005334,2025-06-14,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_518,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-18 04:49:18.005339,2025-06-18,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_519,Facebook,Neutral,Saw Facebook mentioned in the news today.,2025-06-28 04:49:18.005345,2025-06-28,saw facebook mentioned in the news today,41,7,0,0,2
+tweet_520,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-12 04:49:18.005351,2025-06-12,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_521,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-06-28 04:49:18.005357,2025-06-28,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_522,Google,Negative,Google needs to fix their issues immediately.,2025-06-29 04:49:18.005363,2025-06-29,google needs to fix their issues immediately,45,7,0,0,1
+tweet_523,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-06 04:49:18.005369,2025-06-06,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_524,Apple,Positive,Apple really outdid themselves this time. Incredible innovation! #apple #tech,2025-06-16 04:49:18.005376,2025-06-16,apple really outdid themselves this time incredible innovation,77,10,1,0,2
+tweet_525,Apple,Negative,Apple has gone downhill lately. Very disappointed.,2025-06-08 04:49:18.005381,2025-06-08,apple has gone downhill lately very disappointed,50,7,0,0,2
+tweet_526,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-28 04:49:18.005387,2025-06-28,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_527,OpenAI,Positive,Love the new OpenAI product! Amazing features and great design.,2025-06-26 04:49:18.005397,2025-06-26,love the new openai product amazing features and great design,63,10,1,0,5
+tweet_528,Google,Neutral,Google released their annual report.,2025-06-16 04:49:18.005649,2025-06-16,google released their annual report,36,5,0,0,1
+tweet_529,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-14 04:49:18.005662,2025-06-14,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_530,OpenAI,Positive,OpenAI continues to lead the market with excellent products.,2025-07-04 04:49:18.005670,2025-07-04,openai continues to lead the market with excellent products,60,9,0,0,3
+tweet_531,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-22 04:49:18.005678,2025-06-22,saw openai mentioned in the news today,39,7,0,0,4
+tweet_532,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-05 04:49:18.005684,2025-06-05,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_533,Facebook,Neutral,Facebook is hosting a conference next month.,2025-06-22 04:49:18.005690,2025-06-22,facebook is hosting a conference next month,44,7,0,0,1
+tweet_534,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-18 04:49:18.005696,2025-06-18,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_535,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-06-13 04:49:18.005702,2025-06-13,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_536,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-05 04:49:18.005708,2025-06-05,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_537,Facebook,Neutral,Facebook released their annual report.,2025-06-28 04:49:18.005713,2025-06-28,facebook released their annual report,38,5,0,0,1
+tweet_538,Amazon,Positive,Just tried the latest Amazon service and I'm impressed!,2025-06-06 04:49:18.005724,2025-06-06,just tried the latest amazon service and im impressed,55,9,1,0,3
+tweet_539,Twitter,Negative,Twitter really disappointed me with their latest update.,2025-06-09 04:49:18.005730,2025-06-09,twitter really disappointed me with their latest update,56,8,0,0,1
+tweet_540,Google,Positive,Just tried the latest Google service and I'm impressed!,2025-06-16 04:49:18.005736,2025-06-16,just tried the latest google service and im impressed,55,9,1,0,3
+tweet_541,SpaceX,Positive,Love the new SpaceX product! Amazing features and great design.,2025-06-11 04:49:18.005742,2025-06-11,love the new spacex product amazing features and great design,63,10,1,0,4
+tweet_542,SpaceX,Neutral,SpaceX released their annual report.,2025-06-29 04:49:18.005748,2025-06-29,spacex released their annual report,36,5,0,0,2
+tweet_543,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-29 04:49:18.005754,2025-06-29,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_544,Tesla,Neutral,Update: Tesla stock price changed today.,2025-06-13 04:49:18.005760,2025-06-13,update tesla stock price changed today,40,6,0,0,2
+tweet_545,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-28 04:49:18.005765,2025-06-28,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_546,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-06-18 04:49:18.005771,2025-06-18,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_547,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-06-07 04:49:18.005777,2025-06-07,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_548,Twitter,Negative,Twitter really disappointed me with their latest update.,2025-06-12 04:49:18.005783,2025-06-12,twitter really disappointed me with their latest update,56,8,0,0,1
+tweet_549,Twitter,Negative,Not happy with Twitter's customer service today.,2025-06-22 04:49:18.005788,2025-06-22,not happy with twitters customer service today,48,7,0,0,2
+tweet_550,Apple,Neutral,Saw Apple mentioned in the news today.,2025-07-05 04:49:18.005794,2025-07-05,saw apple mentioned in the news today,38,7,0,0,2
+tweet_551,Amazon,Neutral,Amazon released their annual report.,2025-06-22 04:49:18.005800,2025-06-22,amazon released their annual report,36,5,0,0,1
+tweet_552,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation!,2025-06-23 04:49:18.005806,2025-06-23,amazon really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_553,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-05 04:49:18.005811,2025-06-05,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_554,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-06-15 04:49:18.005817,2025-06-15,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_555,Twitter,Negative,Not happy with Twitter's customer service today.,2025-06-24 04:49:18.005823,2025-06-24,not happy with twitters customer service today,48,7,0,0,2
+tweet_556,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-06-06 04:49:18.005829,2025-06-06,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_557,OpenAI,Neutral,OpenAI announced their quarterly results today.,2025-06-09 04:49:18.005834,2025-06-09,openai announced their quarterly results today,47,6,0,0,3
+tweet_558,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-22 04:49:18.005840,2025-06-22,tesla announced their quarterly results today,46,6,0,0,1
+tweet_559,Microsoft,Neutral,Saw Microsoft mentioned in the news today. #microsoft #tech,2025-07-01 04:49:18.005851,2025-07-01,saw microsoft mentioned in the news today,59,9,0,0,2
+tweet_560,Apple,Positive,Great experience with Apple. Highly recommend!,2025-07-04 04:49:18.005857,2025-07-04,great experience with apple highly recommend,46,6,1,0,3
+tweet_561,SpaceX,Neutral,SpaceX released their annual report.,2025-06-14 04:49:18.005863,2025-06-14,spacex released their annual report,36,5,0,0,2
+tweet_562,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-22 04:49:18.005869,2025-06-22,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_563,Apple,Positive,Great experience with Apple. Highly recommend!,2025-06-18 04:49:18.005874,2025-06-18,great experience with apple highly recommend,46,6,1,0,3
+tweet_564,Amazon,Positive,Great experience with Amazon. Highly recommend!,2025-06-14 04:49:18.005880,2025-06-14,great experience with amazon highly recommend,47,6,1,0,3
+tweet_565,Facebook,Positive,Love the new Facebook product! Amazing features and great design.,2025-06-19 04:49:18.005886,2025-06-19,love the new facebook product amazing features and great design,65,10,1,0,3
+tweet_566,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-27 04:49:18.005892,2025-06-27,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_567,Netflix,Negative,Terrible experience with Netflix. Won't recommend. #netflix #tech,2025-06-05 04:49:18.005898,2025-06-05,terrible experience with netflix wont recommend,65,8,0,0,3
+tweet_568,Facebook,Negative,Facebook has gone downhill lately. Very disappointed.,2025-06-13 04:49:18.005903,2025-06-13,facebook has gone downhill lately very disappointed,53,7,0,0,2
+tweet_569,Google,Negative,Google really disappointed me with their latest update.,2025-06-08 04:49:18.005913,2025-06-08,google really disappointed me with their latest update,55,8,0,0,1
+tweet_570,Apple,Positive,Apple continues to lead the market with excellent products.,2025-06-18 04:49:18.005919,2025-06-18,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_571,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-07-03 04:49:18.005925,2025-07-03,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_572,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-06-08 04:49:18.005935,2025-06-08,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_573,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-07 04:49:18.005941,2025-06-07,tesla announced their quarterly results today,46,6,0,0,1
+tweet_574,SpaceX,Negative,SpaceX needs to fix their issues immediately. #spacex #tech,2025-07-03 04:49:18.005948,2025-07-03,spacex needs to fix their issues immediately,59,9,0,0,2
+tweet_575,Amazon,Neutral,Amazon released their annual report.,2025-06-30 04:49:18.005953,2025-06-30,amazon released their annual report,36,5,0,0,1
+tweet_576,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-06-11 04:49:18.005959,2025-06-11,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_577,Facebook,Positive,Just tried the latest Facebook service and I'm impressed!,2025-06-28 04:49:18.005965,2025-06-28,just tried the latest facebook service and im impressed,57,9,1,0,3
+tweet_578,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-06-11 04:49:18.005975,2025-06-11,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_579,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-24 04:49:18.005982,2025-06-24,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_580,Apple,Positive,Apple continues to lead the market with excellent products.,2025-07-03 04:49:18.005987,2025-07-03,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_581,Netflix,Neutral,Netflix released their annual report.,2025-06-23 04:49:18.005997,2025-06-23,netflix released their annual report,37,5,0,0,1
+tweet_582,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-21 04:49:18.006003,2025-06-21,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_583,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-23 04:49:18.006008,2025-06-23,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_584,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-07-03 04:49:18.006014,2025-07-03,great experience with facebook highly recommend,49,6,1,0,3
+tweet_585,SpaceX,Negative,Not happy with SpaceX's customer service today.,2025-07-03 04:49:18.006019,2025-07-03,not happy with spacexs customer service today,47,7,0,0,3
+tweet_586,Amazon,Positive,Amazon continues to lead the market with excellent products.,2025-06-15 04:49:18.006025,2025-06-15,amazon continues to lead the market with excellent products,60,9,0,0,1
+tweet_587,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-07-02 04:49:18.006030,2025-07-02,update microsoft stock price changed today,44,6,0,0,2
+tweet_588,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-06-11 04:49:18.006036,2025-06-11,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_589,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation! #amazon #tech,2025-06-22 04:49:18.006042,2025-06-22,amazon really outdid themselves this time incredible innovation,79,10,1,0,2
+tweet_590,Twitter,Neutral,Twitter released their annual report.,2025-07-02 04:49:18.006047,2025-07-02,twitter released their annual report,37,5,0,0,1
+tweet_591,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-16 04:49:18.006056,2025-06-16,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_592,SpaceX,Negative,Terrible experience with SpaceX. Won't recommend. #spacex #tech,2025-06-22 04:49:18.006063,2025-06-22,terrible experience with spacex wont recommend,63,8,0,0,4
+tweet_593,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-06-28 04:49:18.006069,2025-06-28,great experience with facebook highly recommend,49,6,1,0,3
+tweet_594,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-30 04:49:18.006075,2025-06-30,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_595,Microsoft,Negative,Microsoft needs to fix their issues immediately.,2025-07-01 04:49:18.006081,2025-07-01,microsoft needs to fix their issues immediately,48,7,0,0,1
+tweet_596,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-26 04:49:18.006086,2025-06-26,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_597,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-28 04:49:18.006091,2025-06-28,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_598,Twitter,Neutral,Twitter released their annual report.,2025-07-02 04:49:18.006097,2025-07-02,twitter released their annual report,37,5,0,0,1
+tweet_599,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-25 04:49:18.006103,2025-06-25,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_600,SpaceX,Negative,SpaceX needs to fix their issues immediately.,2025-06-22 04:49:18.006113,2025-06-22,spacex needs to fix their issues immediately,45,7,0,0,2
+tweet_601,SpaceX,Positive,Just tried the latest SpaceX service and I'm impressed!,2025-06-05 04:49:18.006120,2025-06-05,just tried the latest spacex service and im impressed,55,9,1,0,4
+tweet_602,Google,Negative,Google needs to fix their issues immediately.,2025-06-23 04:49:18.006125,2025-06-23,google needs to fix their issues immediately,45,7,0,0,1
+tweet_603,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-06-10 04:49:18.006131,2025-06-10,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_604,Google,Negative,Terrible experience with Google. Won't recommend.,2025-06-10 04:49:18.006137,2025-06-10,terrible experience with google wont recommend,49,6,0,0,3
+tweet_605,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-29 04:49:18.006142,2025-06-29,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_606,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-18 04:49:18.006148,2025-06-18,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_607,Apple,Neutral,Update: Apple stock price changed today.,2025-06-29 04:49:18.006153,2025-06-29,update apple stock price changed today,40,6,0,0,2
+tweet_608,Twitter,Negative,Twitter really disappointed me with their latest update.,2025-06-10 04:49:18.006159,2025-06-10,twitter really disappointed me with their latest update,56,8,0,0,1
+tweet_609,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-26 04:49:18.006165,2025-06-26,update facebook stock price changed today,43,6,0,0,2
+tweet_610,Google,Negative,Not happy with Google's customer service today.,2025-06-10 04:49:18.006170,2025-06-10,not happy with googles customer service today,47,7,0,0,2
+tweet_611,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-20 04:49:18.006176,2025-06-20,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_612,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed.,2025-06-06 04:49:18.006181,2025-06-06,spacex has gone downhill lately very disappointed,51,7,0,0,3
+tweet_613,Facebook,Neutral,Facebook announced their quarterly results today.,2025-06-24 04:49:18.006187,2025-06-24,facebook announced their quarterly results today,49,6,0,0,1
+tweet_614,OpenAI,Neutral,OpenAI announced their quarterly results today.,2025-06-28 04:49:18.006193,2025-06-28,openai announced their quarterly results today,47,6,0,0,3
+tweet_615,Netflix,Positive,Great experience with Netflix. Highly recommend! #netflix #tech,2025-06-15 04:49:18.006199,2025-06-15,great experience with netflix highly recommend,63,8,1,0,3
+tweet_616,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-07-02 04:49:18.006204,2025-07-02,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_617,Amazon,Positive,Great experience with Amazon. Highly recommend!,2025-06-18 04:49:18.006210,2025-06-18,great experience with amazon highly recommend,47,6,1,0,3
+tweet_618,SpaceX,Neutral,SpaceX released their annual report.,2025-06-24 04:49:18.006215,2025-06-24,spacex released their annual report,36,5,0,0,2
+tweet_619,Facebook,Negative,Facebook has gone downhill lately. Very disappointed.,2025-07-01 04:49:18.006227,2025-07-01,facebook has gone downhill lately very disappointed,53,7,0,0,2
+tweet_620,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-22 04:49:18.006233,2025-06-22,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_621,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-06-25 04:49:18.006239,2025-06-25,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_622,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-20 04:49:18.006244,2025-06-20,great experience with twitter highly recommend,48,6,1,0,3
+tweet_623,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-26 04:49:18.006549,2025-06-26,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_624,Apple,Neutral,Apple announced their quarterly results today. #apple #tech,2025-06-25 04:49:18.006563,2025-06-25,apple announced their quarterly results today,59,8,0,0,1
+tweet_625,Tesla,Neutral,Saw Tesla mentioned in the news today.,2025-06-12 04:49:18.006572,2025-06-12,saw tesla mentioned in the news today,38,7,0,0,2
+tweet_626,Google,Neutral,Saw Google mentioned in the news today.,2025-06-25 04:49:18.006579,2025-06-25,saw google mentioned in the news today,39,7,0,0,2
+tweet_627,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend.,2025-06-23 04:49:18.006585,2025-06-23,terrible experience with openai wont recommend,49,6,0,0,5
+tweet_628,Microsoft,Positive,Microsoft continues to lead the market with excellent products.,2025-06-12 04:49:18.006596,2025-06-12,microsoft continues to lead the market with excellent products,63,9,0,0,1
+tweet_629,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-23 04:49:18.006603,2025-06-23,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_630,Apple,Neutral,Saw Apple mentioned in the news today.,2025-06-11 04:49:18.006608,2025-06-11,saw apple mentioned in the news today,38,7,0,0,2
+tweet_631,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-18 04:49:18.006615,2025-06-18,tesla announced their quarterly results today,46,6,0,0,1
+tweet_632,Microsoft,Negative,Microsoft needs to fix their issues immediately.,2025-07-02 04:49:18.006624,2025-07-02,microsoft needs to fix their issues immediately,48,7,0,0,1
+tweet_633,Amazon,Neutral,Update: Amazon stock price changed today.,2025-06-15 04:49:18.006631,2025-06-15,update amazon stock price changed today,41,6,0,0,2
+tweet_634,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-17 04:49:18.006637,2025-06-17,update netflix stock price changed today,42,6,0,0,2
+tweet_635,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-16 04:49:18.006643,2025-06-16,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_636,Microsoft,Neutral,Microsoft is hosting a conference next month.,2025-06-17 04:49:18.006649,2025-06-17,microsoft is hosting a conference next month,45,7,0,0,1
+tweet_637,Tesla,Neutral,Saw Tesla mentioned in the news today.,2025-06-28 04:49:18.006654,2025-06-28,saw tesla mentioned in the news today,38,7,0,0,2
+tweet_638,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation!,2025-07-01 04:49:18.006660,2025-07-01,amazon really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_639,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend.,2025-06-17 04:49:18.006666,2025-06-17,terrible experience with openai wont recommend,49,6,0,0,5
+tweet_640,Facebook,Negative,Not happy with Facebook's customer service today.,2025-06-18 04:49:18.006672,2025-06-18,not happy with facebooks customer service today,49,7,0,0,2
+tweet_641,Microsoft,Neutral,Saw Microsoft mentioned in the news today.,2025-07-01 04:49:18.006678,2025-07-01,saw microsoft mentioned in the news today,42,7,0,0,2
+tweet_642,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-08 04:49:18.006684,2025-06-08,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_643,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-09 04:49:18.006690,2025-06-09,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_644,Facebook,Neutral,Facebook released their annual report.,2025-06-22 04:49:18.006696,2025-06-22,facebook released their annual report,38,5,0,0,1
+tweet_645,Twitter,Negative,Terrible experience with Twitter. Won't recommend.,2025-07-03 04:49:18.006702,2025-07-03,terrible experience with twitter wont recommend,50,6,0,0,3
+tweet_646,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-27 04:49:18.006708,2025-06-27,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_647,Google,Neutral,Google is hosting a conference next month.,2025-06-21 04:49:18.006714,2025-06-21,google is hosting a conference next month,42,7,0,0,1
+tweet_648,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-07-02 04:49:18.006720,2025-07-02,update spacex stock price changed today,41,6,0,0,3
+tweet_649,SpaceX,Positive,Just tried the latest SpaceX service and I'm impressed!,2025-06-09 04:49:18.006725,2025-06-09,just tried the latest spacex service and im impressed,55,9,1,0,4
+tweet_650,Netflix,Neutral,Netflix announced their quarterly results today.,2025-06-21 04:49:18.006735,2025-06-21,netflix announced their quarterly results today,48,6,0,0,1
+tweet_651,OpenAI,Positive,OpenAI continues to lead the market with excellent products.,2025-06-09 04:49:18.006742,2025-06-09,openai continues to lead the market with excellent products,60,9,0,0,3
+tweet_652,Google,Negative,Google really disappointed me with their latest update.,2025-06-24 04:49:18.006956,2025-06-24,google really disappointed me with their latest update,55,8,0,0,1
+tweet_653,Tesla,Negative,Tesla really disappointed me with their latest update.,2025-06-28 04:49:18.006963,2025-06-28,tesla really disappointed me with their latest update,54,8,0,0,1
+tweet_654,Google,Neutral,Google released their annual report.,2025-06-08 04:49:18.006971,2025-06-08,google released their annual report,36,5,0,0,1
+tweet_655,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-07-01 04:49:18.006980,2025-07-01,update spacex stock price changed today,41,6,0,0,3
+tweet_656,Google,Positive,Love the new Google product! Amazing features and great design.,2025-06-18 04:49:18.006986,2025-06-18,love the new google product amazing features and great design,63,10,1,0,3
+tweet_657,Amazon,Neutral,Amazon released their annual report.,2025-06-13 04:49:18.006992,2025-06-13,amazon released their annual report,36,5,0,0,1
+tweet_658,Amazon,Negative,Amazon has gone downhill lately. Very disappointed.,2025-06-08 04:49:18.006998,2025-06-08,amazon has gone downhill lately very disappointed,51,7,0,0,2
+tweet_659,OpenAI,Neutral,OpenAI announced their quarterly results today.,2025-06-11 04:49:18.007003,2025-06-11,openai announced their quarterly results today,47,6,0,0,3
+tweet_660,Facebook,Positive,Just tried the latest Facebook service and I'm impressed!,2025-07-01 04:49:18.007009,2025-07-01,just tried the latest facebook service and im impressed,57,9,1,0,3
+tweet_661,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-09 04:49:18.007016,2025-06-09,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_662,Google,Neutral,Update: Google stock price changed today.,2025-06-17 04:49:18.007021,2025-06-17,update google stock price changed today,41,6,0,0,2
+tweet_663,Amazon,Neutral,Update: Amazon stock price changed today.,2025-07-03 04:49:18.007027,2025-07-03,update amazon stock price changed today,41,6,0,0,2
+tweet_664,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-13 04:49:18.007039,2025-06-13,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_665,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-07-05 04:49:18.007045,2025-07-05,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_666,Tesla,Neutral,Update: Tesla stock price changed today.,2025-06-13 04:49:18.007055,2025-06-13,update tesla stock price changed today,40,6,0,0,2
+tweet_667,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-06-05 04:49:18.007060,2025-06-05,great experience with netflix highly recommend,48,6,1,0,3
+tweet_668,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-09 04:49:18.007066,2025-06-09,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_669,Amazon,Negative,Amazon has gone downhill lately. Very disappointed.,2025-06-17 04:49:18.007071,2025-06-17,amazon has gone downhill lately very disappointed,51,7,0,0,2
+tweet_670,Twitter,Negative,Twitter really disappointed me with their latest update. #twitter #tech,2025-06-15 04:49:18.007078,2025-06-15,twitter really disappointed me with their latest update,71,10,0,0,1
+tweet_671,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-30 04:49:18.007084,2025-06-30,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_672,Twitter,Negative,Twitter really disappointed me with their latest update.,2025-06-22 04:49:18.007089,2025-06-22,twitter really disappointed me with their latest update,56,8,0,0,1
+tweet_673,Google,Neutral,Saw Google mentioned in the news today.,2025-06-26 04:49:18.007095,2025-06-26,saw google mentioned in the news today,39,7,0,0,2
+tweet_674,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-27 04:49:18.007102,2025-06-27,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_675,Tesla,Negative,Not happy with Tesla's customer service today. #tesla #tech,2025-06-15 04:49:18.007108,2025-06-15,not happy with teslas customer service today,59,9,0,0,2
+tweet_676,Amazon,Neutral,Saw Amazon mentioned in the news today.,2025-07-03 04:49:18.007114,2025-07-03,saw amazon mentioned in the news today,39,7,0,0,2
+tweet_677,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-07-01 04:49:18.007119,2025-07-01,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_678,SpaceX,Positive,Great experience with SpaceX. Highly recommend!,2025-07-05 04:49:18.007125,2025-07-05,great experience with spacex highly recommend,47,6,1,0,4
+tweet_679,Apple,Neutral,Apple is hosting a conference next month.,2025-06-08 04:49:18.007131,2025-06-08,apple is hosting a conference next month,41,7,0,0,1
+tweet_680,Facebook,Neutral,Saw Facebook mentioned in the news today.,2025-06-28 04:49:18.007136,2025-06-28,saw facebook mentioned in the news today,41,7,0,0,2
+tweet_681,Facebook,Positive,Love the new Facebook product! Amazing features and great design.,2025-06-24 04:49:18.007142,2025-06-24,love the new facebook product amazing features and great design,65,10,1,0,3
+tweet_682,Amazon,Positive,Amazon continues to lead the market with excellent products.,2025-06-11 04:49:18.007147,2025-06-11,amazon continues to lead the market with excellent products,60,9,0,0,1
+tweet_683,Microsoft,Neutral,Saw Microsoft mentioned in the news today. #microsoft #tech,2025-06-17 04:49:18.007154,2025-06-17,saw microsoft mentioned in the news today,59,9,0,0,2
+tweet_684,Apple,Neutral,Saw Apple mentioned in the news today.,2025-06-12 04:49:18.007163,2025-06-12,saw apple mentioned in the news today,38,7,0,0,2
+tweet_685,Google,Neutral,Saw Google mentioned in the news today.,2025-06-16 04:49:18.007170,2025-06-16,saw google mentioned in the news today,39,7,0,0,2
+tweet_686,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-07-01 04:49:18.007175,2025-07-01,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_687,Tesla,Neutral,Update: Tesla stock price changed today.,2025-06-22 04:49:18.007181,2025-06-22,update tesla stock price changed today,40,6,0,0,2
+tweet_688,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-07-03 04:49:18.007187,2025-07-03,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_689,Google,Neutral,Google released their annual report.,2025-06-16 04:49:18.007192,2025-06-16,google released their annual report,36,5,0,0,1
+tweet_690,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-14 04:49:18.007198,2025-06-14,amazon announced their quarterly results today,47,6,0,0,1
+tweet_691,Amazon,Positive,Great experience with Amazon. Highly recommend!,2025-06-29 04:49:18.007203,2025-06-29,great experience with amazon highly recommend,47,6,1,0,3
+tweet_692,Facebook,Negative,Facebook really disappointed me with their latest update.,2025-06-10 04:49:18.007209,2025-06-10,facebook really disappointed me with their latest update,57,8,0,0,1
+tweet_693,Google,Negative,Terrible experience with Google. Won't recommend.,2025-06-20 04:49:18.007215,2025-06-20,terrible experience with google wont recommend,49,6,0,0,3
+tweet_694,SpaceX,Positive,Great experience with SpaceX. Highly recommend!,2025-07-05 04:49:18.007228,2025-07-05,great experience with spacex highly recommend,47,6,1,0,4
+tweet_695,Netflix,Negative,Not happy with Netflix's customer service today.,2025-06-09 04:49:18.007442,2025-06-09,not happy with netflixs customer service today,48,7,0,0,2
+tweet_696,SpaceX,Negative,SpaceX needs to fix their issues immediately.,2025-06-30 04:49:18.007449,2025-06-30,spacex needs to fix their issues immediately,45,7,0,0,2
+tweet_697,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-07-05 04:49:18.007454,2025-07-05,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_698,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-06-05 04:49:18.007460,2025-06-05,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_699,Facebook,Neutral,Facebook is hosting a conference next month.,2025-06-19 04:49:18.007465,2025-06-19,facebook is hosting a conference next month,44,7,0,0,1
+tweet_700,Facebook,Negative,Terrible experience with Facebook. Won't recommend. #facebook #tech,2025-06-18 04:49:18.007472,2025-06-18,terrible experience with facebook wont recommend,67,8,0,0,3
+tweet_701,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-26 04:49:18.007478,2025-06-26,saw openai mentioned in the news today,39,7,0,0,4
+tweet_702,Tesla,Neutral,Saw Tesla mentioned in the news today.,2025-07-01 04:49:18.007483,2025-07-01,saw tesla mentioned in the news today,38,7,0,0,2
+tweet_703,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend.,2025-06-11 04:49:18.007489,2025-06-11,terrible experience with openai wont recommend,49,6,0,0,5
+tweet_704,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-08 04:49:18.007495,2025-06-08,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_705,Google,Positive,Google really outdid themselves this time. Incredible innovation! #google #tech,2025-06-22 04:49:18.007501,2025-06-22,google really outdid themselves this time incredible innovation,79,10,1,0,2
+tweet_706,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-26 04:49:18.007506,2025-06-26,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_707,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-13 04:49:18.007512,2025-06-13,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_708,Apple,Positive,Apple continues to lead the market with excellent products.,2025-06-19 04:49:18.007518,2025-06-19,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_709,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-07-01 04:49:18.007555,2025-07-01,openai is hosting a conference next month,42,7,0,0,3
+tweet_710,Amazon,Neutral,Amazon announced their quarterly results today.,2025-07-05 04:49:18.007568,2025-07-05,amazon announced their quarterly results today,47,6,0,0,1
+tweet_711,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-06-27 04:49:18.007576,2025-06-27,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_712,SpaceX,Neutral,SpaceX announced their quarterly results today.,2025-06-19 04:49:18.007583,2025-06-19,spacex announced their quarterly results today,47,6,0,0,2
+tweet_713,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-30 04:49:18.007589,2025-06-30,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_714,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-07 04:49:18.007595,2025-06-07,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_715,SpaceX,Neutral,SpaceX announced their quarterly results today.,2025-06-19 04:49:18.007601,2025-06-19,spacex announced their quarterly results today,47,6,0,0,2
+tweet_716,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-20 04:49:18.007612,2025-06-20,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_717,Netflix,Negative,Not happy with Netflix's customer service today.,2025-06-05 04:49:18.007618,2025-06-05,not happy with netflixs customer service today,48,7,0,0,2
+tweet_718,Apple,Neutral,Update: Apple stock price changed today.,2025-06-28 04:49:18.007624,2025-06-28,update apple stock price changed today,40,6,0,0,2
+tweet_719,Facebook,Neutral,Facebook is hosting a conference next month.,2025-07-03 04:49:18.007630,2025-07-03,facebook is hosting a conference next month,44,7,0,0,1
+tweet_720,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-07 04:49:18.007636,2025-06-07,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_721,Apple,Positive,Apple really outdid themselves this time. Incredible innovation!,2025-07-04 04:49:18.007641,2025-07-04,apple really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_722,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-11 04:49:18.007647,2025-06-11,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_723,Amazon,Negative,Amazon really disappointed me with their latest update.,2025-07-05 04:49:18.007652,2025-07-05,amazon really disappointed me with their latest update,55,8,0,0,1
+tweet_724,Netflix,Positive,Just tried the latest Netflix service and I'm impressed!,2025-06-26 04:49:18.007658,2025-06-26,just tried the latest netflix service and im impressed,56,9,1,0,3
+tweet_725,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-20 04:49:18.007663,2025-06-20,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_726,Google,Neutral,Google released their annual report.,2025-06-28 04:49:18.007673,2025-06-28,google released their annual report,36,5,0,0,1
+tweet_727,Microsoft,Positive,Microsoft continues to lead the market with excellent products. #microsoft #tech,2025-06-18 04:49:18.007680,2025-06-18,microsoft continues to lead the market with excellent products,80,11,0,0,1
+tweet_728,Netflix,Neutral,Netflix announced their quarterly results today.,2025-07-05 04:49:18.007686,2025-07-05,netflix announced their quarterly results today,48,6,0,0,1
+tweet_729,Facebook,Neutral,Facebook is hosting a conference next month.,2025-06-19 04:49:18.007692,2025-06-19,facebook is hosting a conference next month,44,7,0,0,1
+tweet_730,Google,Negative,Terrible experience with Google. Won't recommend.,2025-07-01 04:49:18.007698,2025-07-01,terrible experience with google wont recommend,49,6,0,0,3
+tweet_731,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-06-07 04:49:18.007704,2025-06-07,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_732,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-06-12 04:49:18.007709,2025-06-12,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_733,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-15 04:49:18.007715,2025-06-15,tesla announced their quarterly results today,46,6,0,0,1
+tweet_734,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-06-22 04:49:18.007724,2025-06-22,great experience with facebook highly recommend,49,6,1,0,3
+tweet_735,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed!,2025-06-25 04:49:18.007731,2025-06-25,just tried the latest microsoft service and im impressed,58,9,1,0,3
+tweet_736,Facebook,Neutral,Facebook is hosting a conference next month.,2025-06-27 04:49:18.007737,2025-06-27,facebook is hosting a conference next month,44,7,0,0,1
+tweet_737,Google,Positive,Google really outdid themselves this time. Incredible innovation!,2025-06-11 04:49:18.007746,2025-06-11,google really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_738,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-21 04:49:18.007752,2025-06-21,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_739,Twitter,Negative,Terrible experience with Twitter. Won't recommend.,2025-06-24 04:49:18.007758,2025-06-24,terrible experience with twitter wont recommend,50,6,0,0,3
+tweet_740,Google,Negative,Google needs to fix their issues immediately.,2025-06-08 04:49:18.007763,2025-06-08,google needs to fix their issues immediately,45,7,0,0,1
+tweet_741,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-06-26 04:49:18.007769,2025-06-26,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_742,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-25 04:49:18.007775,2025-06-25,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_743,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-23 04:49:18.007781,2025-06-23,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_744,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-30 04:49:18.007787,2025-06-30,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_745,Apple,Negative,Terrible experience with Apple. Won't recommend.,2025-06-18 04:49:18.007792,2025-06-18,terrible experience with apple wont recommend,48,6,0,0,3
+tweet_746,Google,Positive,Google continues to lead the market with excellent products.,2025-06-10 04:49:18.007798,2025-06-10,google continues to lead the market with excellent products,60,9,0,0,1
+tweet_747,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design. #microsoft #tech,2025-06-11 04:49:18.007808,2025-06-11,love the new microsoft product amazing features and great design,83,12,1,0,3
+tweet_748,Google,Positive,Google really outdid themselves this time. Incredible innovation!,2025-06-24 04:49:18.007814,2025-06-24,google really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_749,Tesla,Neutral,Tesla released their annual report.,2025-06-09 04:49:18.007820,2025-06-09,tesla released their annual report,35,5,0,0,1
+tweet_750,Tesla,Positive,Love the new Tesla product! Amazing features and great design.,2025-06-15 04:49:18.007826,2025-06-15,love the new tesla product amazing features and great design,62,10,1,0,3
+tweet_751,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-09 04:49:18.007832,2025-06-09,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_752,Netflix,Positive,Love the new Netflix product! Amazing features and great design.,2025-07-04 04:49:18.007842,2025-07-04,love the new netflix product amazing features and great design,64,10,1,0,3
+tweet_753,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-06-23 04:49:18.007848,2025-06-23,update microsoft stock price changed today,44,6,0,0,2
+tweet_754,Twitter,Positive,Twitter continues to lead the market with excellent products.,2025-06-30 04:49:18.007854,2025-06-30,twitter continues to lead the market with excellent products,61,9,0,0,1
+tweet_755,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-06-21 04:49:18.007859,2025-06-21,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_756,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-06-28 04:49:18.007869,2025-06-28,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_757,Amazon,Negative,Terrible experience with Amazon. Won't recommend.,2025-06-20 04:49:18.007875,2025-06-20,terrible experience with amazon wont recommend,49,6,0,0,3
+tweet_758,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-22 04:49:18.007881,2025-06-22,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_759,Google,Neutral,Google released their annual report.,2025-06-10 04:49:18.007886,2025-06-10,google released their annual report,36,5,0,0,1
+tweet_760,OpenAI,Positive,OpenAI continues to lead the market with excellent products.,2025-06-24 04:49:18.007892,2025-06-24,openai continues to lead the market with excellent products,60,9,0,0,3
+tweet_761,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-17 04:49:18.007898,2025-06-17,update twitter stock price changed today,42,6,0,0,2
+tweet_762,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend.,2025-07-05 04:49:18.007904,2025-07-05,terrible experience with openai wont recommend,49,6,0,0,5
+tweet_763,Netflix,Neutral,Saw Netflix mentioned in the news today. #netflix #tech,2025-06-10 04:49:18.007910,2025-06-10,saw netflix mentioned in the news today,55,9,0,0,2
+tweet_764,Amazon,Positive,Amazon continues to lead the market with excellent products.,2025-06-11 04:49:18.007915,2025-06-11,amazon continues to lead the market with excellent products,60,9,0,0,1
+tweet_765,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-14 04:49:18.007921,2025-06-14,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_766,Google,Negative,Google has gone downhill lately. Very disappointed.,2025-06-06 04:49:18.007926,2025-06-06,google has gone downhill lately very disappointed,51,7,0,0,2
+tweet_767,Apple,Positive,Great experience with Apple. Highly recommend!,2025-06-10 04:49:18.007932,2025-06-10,great experience with apple highly recommend,46,6,1,0,3
+tweet_768,Facebook,Negative,Not happy with Facebook's customer service today.,2025-06-17 04:49:18.007938,2025-06-17,not happy with facebooks customer service today,49,7,0,0,2
+tweet_769,Netflix,Neutral,Netflix is hosting a conference next month.,2025-07-05 04:49:18.007943,2025-07-05,netflix is hosting a conference next month,43,7,0,0,1
+tweet_770,Netflix,Neutral,Netflix released their annual report.,2025-06-05 04:49:18.007949,2025-06-05,netflix released their annual report,37,5,0,0,1
+tweet_771,Google,Negative,Google has gone downhill lately. Very disappointed.,2025-06-20 04:49:18.007955,2025-06-20,google has gone downhill lately very disappointed,51,7,0,0,2
+tweet_772,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-28 04:49:18.007960,2025-06-28,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_773,Apple,Neutral,Update: Apple stock price changed today. #apple #tech,2025-06-06 04:49:18.007966,2025-06-06,update apple stock price changed today,53,8,0,0,2
+tweet_774,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-30 04:49:18.007976,2025-06-30,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_775,Netflix,Positive,Love the new Netflix product! Amazing features and great design.,2025-06-13 04:49:18.007982,2025-06-13,love the new netflix product amazing features and great design,64,10,1,0,3
+tweet_776,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-06-05 04:49:18.007988,2025-06-05,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_777,Tesla,Negative,Terrible experience with Tesla. Won't recommend.,2025-06-25 04:49:18.007994,2025-06-25,terrible experience with tesla wont recommend,48,6,0,0,3
+tweet_778,Amazon,Negative,Not happy with Amazon's customer service today.,2025-06-12 04:49:18.007999,2025-06-12,not happy with amazons customer service today,47,7,0,0,2
+tweet_779,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-30 04:49:18.008005,2025-06-30,update facebook stock price changed today,43,6,0,0,2
+tweet_780,OpenAI,Neutral,OpenAI released their annual report.,2025-06-28 04:49:18.008324,2025-06-28,openai released their annual report,36,5,0,0,3
+tweet_781,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-13 04:49:18.008331,2025-06-13,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_782,Amazon,Positive,Amazon really outdid themselves this time. Incredible innovation!,2025-06-05 04:49:18.008337,2025-06-05,amazon really outdid themselves this time incredible innovation,65,8,1,0,2
+tweet_783,SpaceX,Negative,SpaceX has gone downhill lately. Very disappointed. #spacex #tech,2025-06-16 04:49:18.008343,2025-06-16,spacex has gone downhill lately very disappointed,65,9,0,0,3
+tweet_784,Netflix,Neutral,Saw Netflix mentioned in the news today.,2025-07-02 04:49:18.008349,2025-07-02,saw netflix mentioned in the news today,40,7,0,0,2
+tweet_785,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-28 04:49:18.008355,2025-06-28,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_786,Netflix,Negative,Not happy with Netflix's customer service today.,2025-06-05 04:49:18.008366,2025-06-05,not happy with netflixs customer service today,48,7,0,0,2
+tweet_787,Tesla,Neutral,Tesla is hosting a conference next month.,2025-06-27 04:49:18.008387,2025-06-27,tesla is hosting a conference next month,41,7,0,0,1
+tweet_788,Google,Positive,Love the new Google product! Amazing features and great design.,2025-06-10 04:49:18.008401,2025-06-10,love the new google product amazing features and great design,63,10,1,0,3
+tweet_789,Tesla,Neutral,Tesla announced their quarterly results today. #tesla #tech,2025-06-21 04:49:18.008408,2025-06-21,tesla announced their quarterly results today,59,8,0,0,1
+tweet_790,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-23 04:49:18.008413,2025-06-23,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_791,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-20 04:49:18.008419,2025-06-20,update netflix stock price changed today,42,6,0,0,2
+tweet_792,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-07-03 04:49:18.008425,2025-07-03,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_793,Apple,Negative,Apple really disappointed me with their latest update.,2025-06-05 04:49:18.008431,2025-06-05,apple really disappointed me with their latest update,54,8,0,0,1
+tweet_794,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-06-23 04:49:18.008436,2025-06-23,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_795,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-07 04:49:18.008442,2025-06-07,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_796,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-07 04:49:18.008447,2025-06-07,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_797,Twitter,Neutral,Twitter announced their quarterly results today.,2025-06-15 04:49:18.008453,2025-06-15,twitter announced their quarterly results today,48,6,0,0,1
+tweet_798,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-07-02 04:49:18.008458,2025-07-02,update microsoft stock price changed today,44,6,0,0,2
+tweet_799,Netflix,Positive,Netflix really outdid themselves this time. Incredible innovation!,2025-06-18 04:49:18.008464,2025-06-18,netflix really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_800,OpenAI,Negative,OpenAI needs to fix their issues immediately.,2025-07-02 04:49:18.008470,2025-07-02,openai needs to fix their issues immediately,45,7,0,0,3
+tweet_801,Apple,Negative,Apple has gone downhill lately. Very disappointed.,2025-06-20 04:49:18.008475,2025-06-20,apple has gone downhill lately very disappointed,50,7,0,0,2
+tweet_802,Microsoft,Positive,Just tried the latest Microsoft service and I'm impressed! #microsoft #tech,2025-07-03 04:49:18.008481,2025-07-03,just tried the latest microsoft service and im impressed,75,11,1,0,3
+tweet_803,Amazon,Neutral,Amazon released their annual report.,2025-07-02 04:49:18.008487,2025-07-02,amazon released their annual report,36,5,0,0,1
+tweet_804,Apple,Positive,Apple really outdid themselves this time. Incredible innovation!,2025-07-03 04:49:18.008492,2025-07-03,apple really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_805,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-20 04:49:18.008498,2025-06-20,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_806,Twitter,Neutral,Twitter is hosting a conference next month. #twitter #tech,2025-06-18 04:49:18.008504,2025-06-18,twitter is hosting a conference next month,58,9,0,0,1
+tweet_807,Facebook,Positive,Just tried the latest Facebook service and I'm impressed!,2025-06-24 04:49:18.008509,2025-06-24,just tried the latest facebook service and im impressed,57,9,1,0,3
+tweet_808,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-21 04:49:18.008515,2025-06-21,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_809,Amazon,Positive,Just tried the latest Amazon service and I'm impressed!,2025-07-01 04:49:18.008520,2025-07-01,just tried the latest amazon service and im impressed,55,9,1,0,3
+tweet_810,Tesla,Positive,Just tried the latest Tesla service and I'm impressed!,2025-06-22 04:49:18.008556,2025-06-22,just tried the latest tesla service and im impressed,54,9,1,0,3
+tweet_811,SpaceX,Positive,Great experience with SpaceX. Highly recommend! #spacex #tech,2025-06-23 04:49:18.008567,2025-06-23,great experience with spacex highly recommend,61,8,1,0,4
+tweet_812,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-06-06 04:49:18.008580,2025-06-06,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_813,Twitter,Neutral,Saw Twitter mentioned in the news today.,2025-07-03 04:49:18.008587,2025-07-03,saw twitter mentioned in the news today,40,7,0,0,2
+tweet_814,Facebook,Neutral,Facebook announced their quarterly results today.,2025-06-07 04:49:18.008593,2025-06-07,facebook announced their quarterly results today,49,6,0,0,1
+tweet_815,OpenAI,Neutral,OpenAI released their annual report.,2025-06-05 04:49:18.008599,2025-06-05,openai released their annual report,36,5,0,0,3
+tweet_816,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-06-10 04:49:18.008604,2025-06-10,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_817,Google,Positive,Love the new Google product! Amazing features and great design.,2025-06-14 04:49:18.008610,2025-06-14,love the new google product amazing features and great design,63,10,1,0,3
+tweet_818,Facebook,Positive,Facebook really outdid themselves this time. Incredible innovation!,2025-06-27 04:49:18.008621,2025-06-27,facebook really outdid themselves this time incredible innovation,67,8,1,0,2
+tweet_819,Netflix,Neutral,Netflix announced their quarterly results today. #netflix #tech,2025-06-18 04:49:18.008628,2025-06-18,netflix announced their quarterly results today,63,8,0,0,1
+tweet_820,Facebook,Neutral,Facebook is hosting a conference next month.,2025-06-19 04:49:18.008633,2025-06-19,facebook is hosting a conference next month,44,7,0,0,1
+tweet_821,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-10 04:49:18.008639,2025-06-10,great experience with twitter highly recommend,48,6,1,0,3
+tweet_822,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-17 04:49:18.008645,2025-06-17,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_823,SpaceX,Neutral,SpaceX announced their quarterly results today.,2025-06-17 04:49:18.008650,2025-06-17,spacex announced their quarterly results today,47,6,0,0,2
+tweet_824,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-07 04:49:18.008661,2025-06-07,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_825,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-06-17 04:49:18.008667,2025-06-17,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_826,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-23 04:49:18.008673,2025-06-23,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_827,Microsoft,Neutral,Microsoft released their annual report.,2025-06-23 04:49:18.008678,2025-06-23,microsoft released their annual report,39,5,0,0,1
+tweet_828,Apple,Negative,Apple needs to fix their issues immediately.,2025-07-04 04:49:18.008684,2025-07-04,apple needs to fix their issues immediately,44,7,0,0,1
+tweet_829,Twitter,Negative,Twitter needs to fix their issues immediately. #twitter #tech,2025-06-09 04:49:18.008694,2025-06-09,twitter needs to fix their issues immediately,61,9,0,0,1
+tweet_830,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-08 04:49:18.008700,2025-06-08,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_831,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-06-12 04:49:18.008706,2025-06-12,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_832,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-06-16 04:49:18.008712,2025-06-16,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_833,Tesla,Positive,Tesla continues to lead the market with excellent products.,2025-06-09 04:49:18.008717,2025-06-09,tesla continues to lead the market with excellent products,59,9,0,0,1
+tweet_834,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-08 04:49:18.008723,2025-06-08,update facebook stock price changed today,43,6,0,0,2
+tweet_835,Netflix,Positive,Great experience with Netflix. Highly recommend!,2025-07-03 04:49:18.008729,2025-07-03,great experience with netflix highly recommend,48,6,1,0,3
+tweet_836,Amazon,Neutral,Amazon released their annual report.,2025-06-11 04:49:18.008738,2025-06-11,amazon released their annual report,36,5,0,0,1
+tweet_837,OpenAI,Neutral,OpenAI announced their quarterly results today.,2025-06-07 04:49:18.008744,2025-06-07,openai announced their quarterly results today,47,6,0,0,3
+tweet_838,Google,Positive,Google really outdid themselves this time. Incredible innovation! #google #tech,2025-07-04 04:49:18.008750,2025-07-04,google really outdid themselves this time incredible innovation,79,10,1,0,2
+tweet_839,Netflix,Neutral,Saw Netflix mentioned in the news today.,2025-06-09 04:49:18.008756,2025-06-09,saw netflix mentioned in the news today,40,7,0,0,2
+tweet_840,Twitter,Neutral,Update: Twitter stock price changed today.,2025-07-02 04:49:18.008762,2025-07-02,update twitter stock price changed today,42,6,0,0,2
+tweet_841,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-21 04:49:18.008767,2025-06-21,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_842,Microsoft,Negative,Microsoft has gone downhill lately. Very disappointed.,2025-06-24 04:49:18.008773,2025-06-24,microsoft has gone downhill lately very disappointed,54,7,0,0,2
+tweet_843,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-23 04:49:18.008783,2025-06-23,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_844,Apple,Positive,Great experience with Apple. Highly recommend!,2025-06-29 04:49:18.008789,2025-06-29,great experience with apple highly recommend,46,6,1,0,3
+tweet_845,Google,Neutral,Saw Google mentioned in the news today.,2025-06-27 04:49:18.008795,2025-06-27,saw google mentioned in the news today,39,7,0,0,2
+tweet_846,Facebook,Neutral,Facebook announced their quarterly results today.,2025-06-05 04:49:18.008801,2025-06-05,facebook announced their quarterly results today,49,6,0,0,1
+tweet_847,Apple,Negative,Not happy with Apple's customer service today.,2025-06-16 04:49:18.008807,2025-06-16,not happy with apples customer service today,46,7,0,0,2
+tweet_848,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-05 04:49:18.008812,2025-06-05,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_849,Amazon,Neutral,Amazon is hosting a conference next month.,2025-06-23 04:49:18.009167,2025-06-23,amazon is hosting a conference next month,42,7,0,0,1
+tweet_850,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-06-26 04:49:18.009180,2025-06-26,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_851,OpenAI,Neutral,Update: OpenAI stock price changed today.,2025-07-05 04:49:18.009188,2025-07-05,update openai stock price changed today,41,6,0,0,4
+tweet_852,OpenAI,Neutral,OpenAI is hosting a conference next month.,2025-06-16 04:49:18.009195,2025-06-16,openai is hosting a conference next month,42,7,0,0,3
+tweet_853,SpaceX,Negative,SpaceX needs to fix their issues immediately.,2025-06-20 04:49:18.009201,2025-06-20,spacex needs to fix their issues immediately,45,7,0,0,2
+tweet_854,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-08 04:49:18.009207,2025-06-08,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_855,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-19 04:49:18.009213,2025-06-19,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_856,Google,Positive,Great experience with Google. Highly recommend!,2025-06-25 04:49:18.009225,2025-06-25,great experience with google highly recommend,47,6,1,0,3
+tweet_857,Microsoft,Neutral,Microsoft announced their quarterly results today.,2025-06-26 04:49:18.009231,2025-06-26,microsoft announced their quarterly results today,50,6,0,0,1
+tweet_858,Amazon,Negative,Terrible experience with Amazon. Won't recommend.,2025-07-04 04:49:18.009237,2025-07-04,terrible experience with amazon wont recommend,49,6,0,0,3
+tweet_859,SpaceX,Neutral,SpaceX released their annual report.,2025-06-25 04:49:18.009243,2025-06-25,spacex released their annual report,36,5,0,0,2
+tweet_860,Google,Neutral,Google released their annual report.,2025-06-20 04:49:18.009249,2025-06-20,google released their annual report,36,5,0,0,1
+tweet_861,Netflix,Neutral,Netflix is hosting a conference next month.,2025-06-09 04:49:18.009255,2025-06-09,netflix is hosting a conference next month,43,7,0,0,1
+tweet_862,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed! #openai #tech,2025-07-01 04:49:18.009262,2025-07-01,just tried the latest openai service and im impressed,69,11,1,0,5
+tweet_863,Amazon,Neutral,Amazon released their annual report.,2025-06-30 04:49:18.009268,2025-06-30,amazon released their annual report,36,5,0,0,1
+tweet_864,Netflix,Neutral,Netflix announced their quarterly results today.,2025-06-28 04:49:18.009274,2025-06-28,netflix announced their quarterly results today,48,6,0,0,1
+tweet_865,Amazon,Negative,Amazon needs to fix their issues immediately.,2025-06-17 04:49:18.009280,2025-06-17,amazon needs to fix their issues immediately,45,7,0,0,1
+tweet_866,Amazon,Negative,Amazon really disappointed me with their latest update.,2025-06-08 04:49:18.009285,2025-06-08,amazon really disappointed me with their latest update,55,8,0,0,1
+tweet_867,SpaceX,Neutral,SpaceX released their annual report. #spacex #tech,2025-06-07 04:49:18.009292,2025-06-07,spacex released their annual report,50,7,0,0,2
+tweet_868,Google,Neutral,Google announced their quarterly results today.,2025-06-23 04:49:18.009297,2025-06-23,google announced their quarterly results today,47,6,0,0,1
+tweet_869,OpenAI,Negative,Terrible experience with OpenAI. Won't recommend. #openai #tech,2025-06-08 04:49:18.009303,2025-06-08,terrible experience with openai wont recommend,63,8,0,0,5
+tweet_870,Microsoft,Positive,Microsoft really outdid themselves this time. Incredible innovation!,2025-06-17 04:49:18.009309,2025-06-17,microsoft really outdid themselves this time incredible innovation,68,8,1,0,2
+tweet_871,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-30 04:49:18.009315,2025-06-30,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_872,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-30 04:49:18.009321,2025-06-30,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_873,Netflix,Neutral,Netflix announced their quarterly results today. #netflix #tech,2025-06-27 04:49:18.009327,2025-06-27,netflix announced their quarterly results today,63,8,0,0,1
+tweet_874,Google,Positive,Great experience with Google. Highly recommend!,2025-06-20 04:49:18.009333,2025-06-20,great experience with google highly recommend,47,6,1,0,3
+tweet_875,Tesla,Positive,Great experience with Tesla. Highly recommend!,2025-06-22 04:49:18.009343,2025-06-22,great experience with tesla highly recommend,46,6,1,0,3
+tweet_876,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-07-04 04:49:18.009349,2025-07-04,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_877,OpenAI,Positive,Just tried the latest OpenAI service and I'm impressed!,2025-06-07 04:49:18.009355,2025-06-07,just tried the latest openai service and im impressed,55,9,1,0,5
+tweet_878,Netflix,Neutral,Saw Netflix mentioned in the news today. #netflix #tech,2025-07-05 04:49:18.009361,2025-07-05,saw netflix mentioned in the news today,55,9,0,0,2
+tweet_879,Google,Positive,Just tried the latest Google service and I'm impressed!,2025-07-02 04:49:18.009366,2025-07-02,just tried the latest google service and im impressed,55,9,1,0,3
+tweet_880,Facebook,Neutral,Facebook released their annual report.,2025-07-03 04:49:18.009372,2025-07-03,facebook released their annual report,38,5,0,0,1
+tweet_881,Apple,Negative,Apple needs to fix their issues immediately.,2025-06-19 04:49:18.009382,2025-06-19,apple needs to fix their issues immediately,44,7,0,0,1
+tweet_882,SpaceX,Neutral,SpaceX is hosting a conference next month.,2025-06-14 04:49:18.009388,2025-06-14,spacex is hosting a conference next month,42,7,0,0,2
+tweet_883,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-29 04:49:18.009394,2025-06-29,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_884,Microsoft,Negative,Microsoft really disappointed me with their latest update.,2025-06-12 04:49:18.009400,2025-06-12,microsoft really disappointed me with their latest update,58,8,0,0,1
+tweet_885,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-30 04:49:18.009406,2025-06-30,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_886,Tesla,Negative,Tesla really disappointed me with their latest update.,2025-06-15 04:49:18.009416,2025-06-15,tesla really disappointed me with their latest update,54,8,0,0,1
+tweet_887,Amazon,Neutral,Amazon released their annual report. #amazon #tech,2025-07-04 04:49:18.009423,2025-07-04,amazon released their annual report,50,7,0,0,1
+tweet_888,Tesla,Neutral,Tesla announced their quarterly results today. #tesla #tech,2025-07-02 04:49:18.009429,2025-07-02,tesla announced their quarterly results today,59,8,0,0,1
+tweet_889,Facebook,Negative,Terrible experience with Facebook. Won't recommend.,2025-06-27 04:49:18.009434,2025-06-27,terrible experience with facebook wont recommend,51,6,0,0,3
+tweet_890,Twitter,Neutral,Saw Twitter mentioned in the news today.,2025-06-14 04:49:18.009440,2025-06-14,saw twitter mentioned in the news today,40,7,0,0,2
+tweet_891,Apple,Negative,Terrible experience with Apple. Won't recommend.,2025-06-14 04:49:18.009446,2025-06-14,terrible experience with apple wont recommend,48,6,0,0,3
+tweet_892,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-07-01 04:49:18.009451,2025-07-01,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_893,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-07-02 04:49:18.009457,2025-07-02,great experience with facebook highly recommend,49,6,1,0,3
+tweet_894,Amazon,Positive,Love the new Amazon product! Amazing features and great design.,2025-06-16 04:49:18.009462,2025-06-16,love the new amazon product amazing features and great design,63,10,1,0,3
+tweet_895,Google,Negative,Google has gone downhill lately. Very disappointed.,2025-06-24 04:49:18.009468,2025-06-24,google has gone downhill lately very disappointed,51,7,0,0,2
+tweet_896,Facebook,Negative,Not happy with Facebook's customer service today. #facebook #tech,2025-06-20 04:49:18.009474,2025-06-20,not happy with facebooks customer service today,65,9,0,0,2
+tweet_897,Google,Neutral,Update: Google stock price changed today.,2025-07-05 04:49:18.009480,2025-07-05,update google stock price changed today,41,6,0,0,2
+tweet_898,Apple,Neutral,Apple announced their quarterly results today.,2025-06-09 04:49:18.009486,2025-06-09,apple announced their quarterly results today,46,6,0,0,1
+tweet_899,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-07-03 04:49:18.009491,2025-07-03,update spacex stock price changed today,41,6,0,0,3
+tweet_900,OpenAI,Positive,Love the new OpenAI product! Amazing features and great design.,2025-06-15 04:49:18.009497,2025-06-15,love the new openai product amazing features and great design,63,10,1,0,5
+tweet_901,Google,Negative,Google needs to fix their issues immediately.,2025-07-04 04:49:18.009503,2025-07-04,google needs to fix their issues immediately,45,7,0,0,1
+tweet_902,Tesla,Positive,Love the new Tesla product! Amazing features and great design.,2025-06-24 04:49:18.009508,2025-06-24,love the new tesla product amazing features and great design,62,10,1,0,3
+tweet_903,Netflix,Negative,Netflix really disappointed me with their latest update. #netflix #tech,2025-06-11 04:49:18.009514,2025-06-11,netflix really disappointed me with their latest update,71,10,0,0,1
+tweet_904,Apple,Positive,Apple really outdid themselves this time. Incredible innovation!,2025-06-30 04:49:18.009521,2025-06-30,apple really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_905,Netflix,Negative,Terrible experience with Netflix. Won't recommend.,2025-06-27 04:49:18.009554,2025-06-27,terrible experience with netflix wont recommend,50,6,0,0,3
+tweet_906,Tesla,Negative,Tesla needs to fix their issues immediately.,2025-06-23 04:49:18.009565,2025-06-23,tesla needs to fix their issues immediately,44,7,0,0,1
+tweet_907,Facebook,Negative,Facebook needs to fix their issues immediately.,2025-06-13 04:49:18.009576,2025-06-13,facebook needs to fix their issues immediately,47,7,0,0,1
+tweet_908,Twitter,Negative,Not happy with Twitter's customer service today.,2025-06-13 04:49:18.009584,2025-06-13,not happy with twitters customer service today,48,7,0,0,2
+tweet_909,Apple,Positive,Love the new Apple product! Amazing features and great design.,2025-06-17 04:49:18.009590,2025-06-17,love the new apple product amazing features and great design,62,10,1,0,3
+tweet_910,Twitter,Neutral,Update: Twitter stock price changed today.,2025-06-23 04:49:18.009596,2025-06-23,update twitter stock price changed today,42,6,0,0,2
+tweet_911,Netflix,Neutral,Netflix announced their quarterly results today.,2025-06-07 04:49:18.009602,2025-06-07,netflix announced their quarterly results today,48,6,0,0,1
+tweet_912,Microsoft,Negative,Terrible experience with Microsoft. Won't recommend.,2025-06-22 04:49:18.009608,2025-06-22,terrible experience with microsoft wont recommend,52,6,0,0,3
+tweet_913,Twitter,Positive,Love the new Twitter product! Amazing features and great design.,2025-06-25 04:49:18.009618,2025-06-25,love the new twitter product amazing features and great design,64,10,1,0,3
+tweet_914,Apple,Neutral,Apple released their annual report.,2025-06-17 04:49:18.009624,2025-06-17,apple released their annual report,35,5,0,0,1
+tweet_915,SpaceX,Positive,Just tried the latest SpaceX service and I'm impressed!,2025-06-13 04:49:18.009630,2025-06-13,just tried the latest spacex service and im impressed,55,9,1,0,4
+tweet_916,SpaceX,Positive,SpaceX continues to lead the market with excellent products.,2025-06-28 04:49:18.009636,2025-06-28,spacex continues to lead the market with excellent products,60,9,0,0,2
+tweet_917,Twitter,Negative,Terrible experience with Twitter. Won't recommend.,2025-06-09 04:49:18.009641,2025-06-09,terrible experience with twitter wont recommend,50,6,0,0,3
+tweet_918,OpenAI,Neutral,OpenAI announced their quarterly results today. #openai #tech,2025-06-06 04:49:18.009648,2025-06-06,openai announced their quarterly results today,61,8,0,0,3
+tweet_919,Microsoft,Neutral,Update: Microsoft stock price changed today.,2025-06-08 04:49:18.009654,2025-06-08,update microsoft stock price changed today,44,6,0,0,2
+tweet_920,Microsoft,Positive,Microsoft continues to lead the market with excellent products.,2025-06-25 04:49:18.009660,2025-06-25,microsoft continues to lead the market with excellent products,63,9,0,0,1
+tweet_921,Amazon,Positive,Great experience with Amazon. Highly recommend!,2025-06-15 04:49:18.009669,2025-06-15,great experience with amazon highly recommend,47,6,1,0,3
+tweet_922,Facebook,Negative,Not happy with Facebook's customer service today. #facebook #tech,2025-06-21 04:49:18.009676,2025-06-21,not happy with facebooks customer service today,65,9,0,0,2
+tweet_923,SpaceX,Negative,SpaceX really disappointed me with their latest update.,2025-06-21 04:49:18.009682,2025-06-21,spacex really disappointed me with their latest update,55,8,0,0,2
+tweet_924,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-07-05 04:49:18.009687,2025-07-05,netflix continues to lead the market with excellent products,61,9,0,0,1
+tweet_925,Tesla,Negative,Terrible experience with Tesla. Won't recommend. #tesla #tech,2025-06-18 04:49:18.009694,2025-06-18,terrible experience with tesla wont recommend,61,8,0,0,3
+tweet_926,Apple,Positive,Great experience with Apple. Highly recommend!,2025-06-15 04:49:18.009699,2025-06-15,great experience with apple highly recommend,46,6,1,0,3
+tweet_927,Amazon,Neutral,Amazon released their annual report.,2025-06-14 04:49:18.009705,2025-06-14,amazon released their annual report,36,5,0,0,1
+tweet_928,Twitter,Negative,Twitter needs to fix their issues immediately.,2025-06-09 04:49:18.009711,2025-06-09,twitter needs to fix their issues immediately,46,7,0,0,1
+tweet_929,Google,Negative,Google needs to fix their issues immediately.,2025-06-16 04:49:18.009716,2025-06-16,google needs to fix their issues immediately,45,7,0,0,1
+tweet_930,SpaceX,Negative,SpaceX needs to fix their issues immediately.,2025-07-02 04:49:18.009722,2025-07-02,spacex needs to fix their issues immediately,45,7,0,0,2
+tweet_931,Tesla,Neutral,Saw Tesla mentioned in the news today. #tesla #tech,2025-06-24 04:49:18.009728,2025-06-24,saw tesla mentioned in the news today,51,9,0,0,2
+tweet_932,Amazon,Neutral,Amazon released their annual report.,2025-07-02 04:49:18.009734,2025-07-02,amazon released their annual report,36,5,0,0,1
+tweet_933,Apple,Positive,Apple continues to lead the market with excellent products.,2025-06-13 04:49:18.009740,2025-06-13,apple continues to lead the market with excellent products,59,9,0,0,1
+tweet_934,Facebook,Positive,Just tried the latest Facebook service and I'm impressed!,2025-06-29 04:49:18.009746,2025-06-29,just tried the latest facebook service and im impressed,57,9,1,0,3
+tweet_935,Tesla,Negative,Not happy with Tesla's customer service today.,2025-06-10 04:49:18.009751,2025-06-10,not happy with teslas customer service today,46,7,0,0,2
+tweet_936,Google,Neutral,Google is hosting a conference next month.,2025-06-22 04:49:18.009757,2025-06-22,google is hosting a conference next month,42,7,0,0,1
+tweet_937,Apple,Neutral,Apple released their annual report.,2025-06-07 04:49:18.009763,2025-06-07,apple released their annual report,35,5,0,0,1
+tweet_938,Twitter,Negative,Twitter has gone downhill lately. Very disappointed.,2025-07-01 04:49:18.009768,2025-07-01,twitter has gone downhill lately very disappointed,52,7,0,0,2
+tweet_939,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-18 04:49:18.009778,2025-06-18,great experience with twitter highly recommend,48,6,1,0,3
+tweet_940,Facebook,Neutral,Update: Facebook stock price changed today.,2025-06-11 04:49:18.009784,2025-06-11,update facebook stock price changed today,43,6,0,0,2
+tweet_941,Microsoft,Neutral,Microsoft released their annual report.,2025-06-09 04:49:18.009790,2025-06-09,microsoft released their annual report,39,5,0,0,1
+tweet_942,Microsoft,Positive,Microsoft continues to lead the market with excellent products.,2025-06-16 04:49:18.009796,2025-06-16,microsoft continues to lead the market with excellent products,63,9,0,0,1
+tweet_943,Netflix,Neutral,Update: Netflix stock price changed today.,2025-06-16 04:49:18.009802,2025-06-16,update netflix stock price changed today,42,6,0,0,2
+tweet_944,Google,Negative,Terrible experience with Google. Won't recommend.,2025-06-26 04:49:18.010072,2025-06-26,terrible experience with google wont recommend,49,6,0,0,3
+tweet_945,Twitter,Positive,Twitter really outdid themselves this time. Incredible innovation!,2025-06-13 04:49:18.010080,2025-06-13,twitter really outdid themselves this time incredible innovation,66,8,1,0,2
+tweet_946,OpenAI,Negative,OpenAI has gone downhill lately. Very disappointed.,2025-06-13 04:49:18.010085,2025-06-13,openai has gone downhill lately very disappointed,51,7,0,0,4
+tweet_947,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-06-16 04:49:18.010091,2025-06-16,saw openai mentioned in the news today,39,7,0,0,4
+tweet_948,Amazon,Neutral,Amazon is hosting a conference next month.,2025-07-01 04:49:18.010097,2025-07-01,amazon is hosting a conference next month,42,7,0,0,1
+tweet_949,Microsoft,Neutral,Microsoft released their annual report.,2025-06-25 04:49:18.010103,2025-06-25,microsoft released their annual report,39,5,0,0,1
+tweet_950,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-17 04:49:18.010109,2025-06-17,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_951,Facebook,Neutral,Facebook released their annual report.,2025-06-08 04:49:18.010115,2025-06-08,facebook released their annual report,38,5,0,0,1
+tweet_952,Facebook,Positive,Great experience with Facebook. Highly recommend!,2025-06-23 04:49:18.010120,2025-06-23,great experience with facebook highly recommend,49,6,1,0,3
+tweet_953,Microsoft,Positive,Love the new Microsoft product! Amazing features and great design.,2025-06-11 04:49:18.010126,2025-06-11,love the new microsoft product amazing features and great design,66,10,1,0,3
+tweet_954,Microsoft,Negative,Microsoft needs to fix their issues immediately.,2025-07-04 04:49:18.010132,2025-07-04,microsoft needs to fix their issues immediately,48,7,0,0,1
+tweet_955,Amazon,Positive,Great experience with Amazon. Highly recommend! #amazon #tech,2025-06-09 04:49:18.010138,2025-06-09,great experience with amazon highly recommend,61,8,1,0,3
+tweet_956,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-12 04:49:18.010144,2025-06-12,great experience with twitter highly recommend,48,6,1,0,3
+tweet_957,OpenAI,Positive,Great experience with OpenAI. Highly recommend!,2025-06-19 04:49:18.010154,2025-06-19,great experience with openai highly recommend,47,6,1,0,5
+tweet_958,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-23 04:49:18.010160,2025-06-23,amazon announced their quarterly results today,47,6,0,0,1
+tweet_959,Facebook,Neutral,Facebook is hosting a conference next month.,2025-07-04 04:49:18.010166,2025-07-04,facebook is hosting a conference next month,44,7,0,0,1
+tweet_960,Apple,Neutral,Apple is hosting a conference next month.,2025-06-08 04:49:18.010171,2025-06-08,apple is hosting a conference next month,41,7,0,0,1
+tweet_961,Twitter,Positive,Just tried the latest Twitter service and I'm impressed!,2025-06-18 04:49:18.010177,2025-06-18,just tried the latest twitter service and im impressed,56,9,1,0,3
+tweet_962,SpaceX,Positive,SpaceX really outdid themselves this time. Incredible innovation!,2025-06-30 04:49:18.010183,2025-06-30,spacex really outdid themselves this time incredible innovation,65,8,1,0,3
+tweet_963,Tesla,Positive,Tesla really outdid themselves this time. Incredible innovation!,2025-07-02 04:49:18.010189,2025-07-02,tesla really outdid themselves this time incredible innovation,64,8,1,0,2
+tweet_964,Facebook,Positive,Facebook continues to lead the market with excellent products.,2025-06-27 04:49:18.010217,2025-06-27,facebook continues to lead the market with excellent products,62,9,0,0,1
+tweet_965,Microsoft,Positive,Great experience with Microsoft. Highly recommend!,2025-07-05 04:49:18.010234,2025-07-05,great experience with microsoft highly recommend,50,6,1,0,3
+tweet_966,Netflix,Negative,Not happy with Netflix's customer service today. #netflix #tech,2025-06-06 04:49:18.010249,2025-06-06,not happy with netflixs customer service today,63,9,0,0,2
+tweet_967,Netflix,Neutral,Netflix announced their quarterly results today.,2025-06-15 04:49:18.010257,2025-06-15,netflix announced their quarterly results today,48,6,0,0,1
+tweet_968,SpaceX,Neutral,SpaceX is hosting a conference next month.,2025-06-17 04:49:18.010264,2025-06-17,spacex is hosting a conference next month,42,7,0,0,2
+tweet_969,OpenAI,Negative,OpenAI really disappointed me with their latest update.,2025-06-25 04:49:18.010270,2025-06-25,openai really disappointed me with their latest update,55,8,0,0,3
+tweet_970,OpenAI,Positive,OpenAI really outdid themselves this time. Incredible innovation!,2025-06-10 04:49:18.010276,2025-06-10,openai really outdid themselves this time incredible innovation,65,8,1,0,4
+tweet_971,OpenAI,Positive,OpenAI continues to lead the market with excellent products.,2025-06-23 04:49:18.010285,2025-06-23,openai continues to lead the market with excellent products,60,9,0,0,3
+tweet_972,Tesla,Negative,Not happy with Tesla's customer service today.,2025-06-14 04:49:18.010291,2025-06-14,not happy with teslas customer service today,46,7,0,0,2
+tweet_973,Netflix,Negative,Netflix needs to fix their issues immediately.,2025-06-05 04:49:18.010297,2025-06-05,netflix needs to fix their issues immediately,46,7,0,0,1
+tweet_974,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-06-09 04:49:18.010303,2025-06-09,update spacex stock price changed today,41,6,0,0,3
+tweet_975,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-07 04:49:18.010309,2025-06-07,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_976,SpaceX,Neutral,Saw SpaceX mentioned in the news today.,2025-06-14 04:49:18.010318,2025-06-14,saw spacex mentioned in the news today,39,7,0,0,3
+tweet_977,Netflix,Negative,Netflix really disappointed me with their latest update.,2025-06-18 04:49:18.010325,2025-06-18,netflix really disappointed me with their latest update,56,8,0,0,1
+tweet_978,Amazon,Positive,Great experience with Amazon. Highly recommend!,2025-06-24 04:49:18.010330,2025-06-24,great experience with amazon highly recommend,47,6,1,0,3
+tweet_979,OpenAI,Neutral,Update: OpenAI stock price changed today.,2025-06-26 04:49:18.010336,2025-06-26,update openai stock price changed today,41,6,0,0,4
+tweet_980,Google,Negative,Google has gone downhill lately. Very disappointed. #google #tech,2025-07-02 04:49:18.010342,2025-07-02,google has gone downhill lately very disappointed,65,9,0,0,2
+tweet_981,Microsoft,Neutral,Microsoft released their annual report. #microsoft #tech,2025-07-03 04:49:18.010348,2025-07-03,microsoft released their annual report,56,7,0,0,1
+tweet_982,Google,Neutral,Saw Google mentioned in the news today.,2025-06-22 04:49:18.010354,2025-06-22,saw google mentioned in the news today,39,7,0,0,2
+tweet_983,Tesla,Positive,Great experience with Tesla. Highly recommend!,2025-06-07 04:49:18.010360,2025-06-07,great experience with tesla highly recommend,46,6,1,0,3
+tweet_984,Facebook,Neutral,Facebook announced their quarterly results today.,2025-07-01 04:49:18.010366,2025-07-01,facebook announced their quarterly results today,49,6,0,0,1
+tweet_985,Apple,Negative,Apple needs to fix their issues immediately. #apple #tech,2025-07-03 04:49:18.010372,2025-07-03,apple needs to fix their issues immediately,57,9,0,0,1
+tweet_986,Apple,Positive,Just tried the latest Apple service and I'm impressed!,2025-06-17 04:49:18.010378,2025-06-17,just tried the latest apple service and im impressed,54,9,1,0,3
+tweet_987,Google,Negative,Terrible experience with Google. Won't recommend.,2025-06-15 04:49:18.010383,2025-06-15,terrible experience with google wont recommend,49,6,0,0,3
+tweet_988,Facebook,Negative,Facebook needs to fix their issues immediately. #facebook #tech,2025-06-14 04:49:18.010389,2025-06-14,facebook needs to fix their issues immediately,63,9,0,0,1
+tweet_989,Tesla,Neutral,Tesla announced their quarterly results today.,2025-06-16 04:49:18.010395,2025-06-16,tesla announced their quarterly results today,46,6,0,0,1
+tweet_990,Tesla,Neutral,Tesla released their annual report. #tesla #tech,2025-06-08 04:49:18.010401,2025-06-08,tesla released their annual report,48,7,0,0,1
+tweet_991,Tesla,Negative,Tesla has gone downhill lately. Very disappointed.,2025-06-10 04:49:18.010406,2025-06-10,tesla has gone downhill lately very disappointed,50,7,0,0,2
+tweet_992,Amazon,Neutral,Amazon announced their quarterly results today.,2025-06-06 04:49:18.010412,2025-06-06,amazon announced their quarterly results today,47,6,0,0,1
+tweet_993,Twitter,Negative,Terrible experience with Twitter. Won't recommend.,2025-07-05 04:49:18.010417,2025-07-05,terrible experience with twitter wont recommend,50,6,0,0,3
+tweet_994,Twitter,Positive,Great experience with Twitter. Highly recommend!,2025-06-12 04:49:18.010423,2025-06-12,great experience with twitter highly recommend,48,6,1,0,3
+tweet_995,Facebook,Neutral,Facebook is hosting a conference next month.,2025-07-01 04:49:18.010429,2025-07-01,facebook is hosting a conference next month,44,7,0,0,1
+tweet_996,Amazon,Neutral,Amazon is hosting a conference next month.,2025-07-05 04:49:18.010434,2025-07-05,amazon is hosting a conference next month,42,7,0,0,1
+tweet_997,OpenAI,Neutral,Saw OpenAI mentioned in the news today.,2025-07-05 04:49:18.010440,2025-07-05,saw openai mentioned in the news today,39,7,0,0,4
+tweet_998,SpaceX,Neutral,Update: SpaceX stock price changed today.,2025-06-05 04:49:18.010445,2025-06-05,update spacex stock price changed today,41,6,0,0,3
+tweet_999,Tesla,Negative,Not happy with Tesla's customer service today.,2025-06-07 04:49:18.010451,2025-06-07,not happy with teslas customer service today,46,7,0,0,2
+tweet_1000,Netflix,Positive,Netflix continues to lead the market with excellent products.,2025-06-08 04:49:18.010456,2025-06-08,netflix continues to lead the market with excellent products,61,9,0,0,1
